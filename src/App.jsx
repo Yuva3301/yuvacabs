@@ -6,13 +6,11 @@ import Hero from './components/Hero';
 import WhyChooseUs from './components/WhyChooseUs';
 import Services from './components/Services';
 import Pricing from './components/Pricing';
-import LocalSEO from './components/LocalSEO';
 import About from './components/About';
 import FloatingCTA from './components/FloatingCTA';
 import Footer from './components/Footer';
 
 // Code-split heavy secondary pages and below-the-fold modules for sub-second mobile load
-const LocalKeywordMatrix = lazy(() => import('./components/LocalKeywordMatrix'));
 const Testimonials = lazy(() => import('./components/Testimonials'));
 const FAQ = lazy(() => import('./components/FAQ'));
 const Contact = lazy(() => import('./components/Contact'));
@@ -175,10 +173,8 @@ export default function App() {
             <About />
             <Services />
             <Pricing />
-            <LocalSEO />
             <WhyChooseUs />
             <Suspense fallback={<div className="py-12 flex justify-center"><div className="w-6 h-6 border-2 border-brand-yellow border-t-transparent rounded-full animate-spin" /></div>}>
-              <LocalKeywordMatrix />
               <Testimonials />
               <FAQ />
               <Contact />

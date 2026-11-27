@@ -17,16 +17,12 @@ export default function Header({ onAdminToggle, onNavigateAirport, onNavigateLoc
 
   const navItems = [
     { name: 'Home', href: '#home' },
+    { name: 'Airport Taxi', href: '/airport-taxi', isAirport: true },
     { name: 'Local Taxi', href: '/local-taxi', isLocal: true },
     { name: 'Outstation Taxi', href: '/outstation-taxi', isOutstation: true },
-    { name: 'Airport Taxi', href: '/airport-taxi', isAirport: true },
-    { name: 'About', href: '#about' },
     { name: 'Services', href: '#services' },
     { name: 'Pricing', href: '#pricing' },
-    { name: 'Routes', href: '#local-seo' },
     { name: 'Why Us', href: '#why-us' },
-    { name: 'Reviews', href: '#testimonials' },
-    { name: 'FAQs', href: '#faq' },
     { name: 'Contact', href: '#contact' },
   ];
 

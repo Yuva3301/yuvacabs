@@ -56,10 +56,10 @@ export default function About() {
           </h2>
           
           <p className="text-sm sm:text-base text-brand-gray/95 leading-relaxed font-medium">
-            Based in Hosur on Railway Station Road, <strong>Yuva Call Taxi Hosur (YUVA CABS)</strong> is recognized as the most reliable taxi service in Hosur, operating 24 hours a day with instant online taxi booking and call taxi near me dispatch.
+            Based in Hosur on Railway Station Road, <strong>Yuva Call Taxi (YUVA CABS)</strong> is Hosur's trusted 24/7 taxi service. We provide fast 5–10 minute pickups across Hosur town and SIPCOT industrial corridors with transparent, zero-surge pricing.
           </p>
           <p className="text-sm text-brand-gray/90 leading-relaxed font-semibold">
-            Whether you need a local taxi service in Hosur, outstation taxi in Hosur, airport pickup and drop in Hosur, one way taxi in Hosur, seven seater taxi in Hosur, Innova Crysta rental, or swift dzire taxi, we guarantee 5–10 minute pickup with zero surge pricing and verified chauffeurs.
+            Whether you need a quick local city ride, a fixed-rate Bangalore Airport transfer (BLR), or an outstation one-way drop cab, our well-maintained fleet and verified drivers ensure a safe and smooth journey every time.
           </p>
 
           {/* Bullet trust list */}

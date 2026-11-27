@@ -4,13 +4,12 @@ import { FaInstagram, FaGoogle, FaFacebook } from 'react-icons/fa6';
 export default function Footer({ onAdminToggle, onNavigateAirport, onNavigateLocal, onNavigateOutstation }) {
   const quickLinks = [
     { name: 'Home', href: '#home' },
+    { name: 'Bangalore Airport Taxi', href: '/airport-taxi', isAirport: true },
     { name: 'Local Taxi Hosur', href: '/local-taxi', isLocal: true },
     { name: 'Outstation Drop Taxi', href: '/outstation-taxi', isOutstation: true },
-    { name: 'Bangalore Airport Taxi', href: '/airport-taxi', isAirport: true },
-    { name: 'Why Us', href: '#why-us' },
     { name: 'Services', href: '#services' },
     { name: 'Pricing', href: '#pricing' },
-    { name: 'Hosur Routes', href: '#local-seo' },
+    { name: 'Why Us', href: '#why-us' },
   ];
 
   const secondaryLinks = [
