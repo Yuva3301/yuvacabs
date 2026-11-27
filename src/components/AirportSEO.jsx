@@ -72,7 +72,7 @@ export default function AirportSEO() {
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
-          "reviewCount": "1420",
+          "reviewCount": "103",
           "bestRating": "5",
           "worstRating": "1"
         },

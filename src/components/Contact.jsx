@@ -461,7 +461,7 @@ export default function Contact() {
                 <div className="flex items-center space-x-2">
                   <span className="text-[10px] text-blue-400 uppercase font-extrabold tracking-wider">Google Verified Profile</span>
                   <span className="flex items-center text-[11px] font-black text-amber-400">
-                    <Star className="w-3 h-3 fill-amber-400 mr-0.5" /> 4.9 (385+ Reviews)
+                    <Star className="w-3 h-3 fill-amber-400 mr-0.5" /> 4.9 (103 Google Reviews)
                   </span>
                 </div>
                 <span className="text-sm font-bold text-white group-hover:text-blue-300 transition-colors">YUVA CABS on Google Maps</span>

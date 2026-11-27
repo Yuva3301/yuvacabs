@@ -184,7 +184,7 @@ export default function LocalTaxiPage({ theme, setTheme, onNavigateHome }) {
                 {[
                   { val: '5-10 min', lbl: 'Avg Pickup Time' },
                   { val: '₹150', lbl: 'Starting Fare (4 km)' },
-                  { val: '4.9 ★', lbl: '1,420+ Google Reviews' },
+                  { val: '4.9 ★', lbl: '103 Google Reviews' },
                   { val: '24/7', lbl: 'Round-the-Clock' },
                 ].map((s) => (
                   <div key={s.lbl} className="text-center px-4 py-2.5 sm:px-5 sm:py-3 rounded-2xl bg-white/5 border border-white/10">

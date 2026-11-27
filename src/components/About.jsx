@@ -15,7 +15,8 @@ export default function About() {
       <div className="absolute top-1/3 left-1/4 w-[400px] h-[400px] rounded-full bg-brand-blue/5 glow-orb blur-[120px]" />
       <div className="absolute bottom-1/3 right-1/4 w-[300px] h-[300px] rounded-full bg-brand-yellow/5 glow-orb blur-[100px]" />
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
         
         {/* Left Side: Stats Counter Panels */}
         <div className="lg:col-span-6 grid grid-cols-2 gap-6 order-2 lg:order-1">
@@ -90,6 +91,84 @@ export default function About() {
           </div>
         </div>
 
+        </div>
+
+        {/* Real Fleet Showcase Gallery */}
+        <div className="mt-16 pt-12 border-t border-white/10">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4 text-left">
+            <div>
+              <span className="text-xs text-brand-yellow font-extrabold tracking-widest uppercase">Our Own Fleet in Hosur</span>
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+                Real Cabs. Real Drivers. <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-yellow to-brand-gold text-glow-yellow">Hosur Roads.</span>
+              </h3>
+            </div>
+            <p className="text-xs sm:text-sm text-brand-gray max-w-md">
+              100% verified, clean AC Swift Dzire sedans ready 24/7 across Hosur and outstation highways.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="group relative rounded-2xl overflow-hidden border border-white/10 bg-white/5 aspect-[4/3] shadow-lg">
+              <img 
+                src="/fleet/namma-hosur-cabs.jpg" 
+                alt="Yuva Call Taxi fleet at Namma Hosur landmark"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex items-end p-4">
+                <div className="text-left">
+                  <span className="text-[10px] text-brand-yellow font-black uppercase tracking-wider block">Namma Hosur</span>
+                  <span className="text-xs font-bold text-white">Full Fleet Lineup</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative rounded-2xl overflow-hidden border border-white/10 bg-white/5 aspect-[4/3] shadow-lg">
+              <img 
+                src="/fleet/yuva-cabs-sedan.jpg" 
+                alt="Yuva Call Taxi white Swift Dzire cab"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex items-end p-4">
+                <div className="text-left">
+                  <span className="text-[10px] text-brand-yellow font-black uppercase tracking-wider block">AC Sedan</span>
+                  <span className="text-xs font-bold text-white">Swift Dzire (KA 59 6024)</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative rounded-2xl overflow-hidden border border-white/10 bg-white/5 aspect-[4/3] shadow-lg">
+              <img 
+                src="/fleet/yuva-cabs-pair.jpg" 
+                alt="Yuva Call Taxi cabs ready for 24/7 pickup"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex items-end p-4">
+                <div className="text-left">
+                  <span className="text-[10px] text-brand-yellow font-black uppercase tracking-wider block">24/7 Ready</span>
+                  <span className="text-xs font-bold text-white">Fast 5-10 Min Pickup</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative rounded-2xl overflow-hidden border border-white/10 bg-white/5 aspect-[4/3] shadow-lg">
+              <img 
+                src="/fleet/yuva-cabs-rear.jpg" 
+                alt="Yuva Call Taxi branding and contact hotline"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex items-end p-4">
+                <div className="text-left">
+                  <span className="text-[10px] text-brand-yellow font-black uppercase tracking-wider block">Official Hotline</span>
+                  <span className="text-xs font-bold text-white">+91 99442 71322</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

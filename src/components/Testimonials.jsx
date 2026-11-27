@@ -69,7 +69,7 @@ export default function Testimonials() {
                 <span className="font-extrabold text-brand-yellow flex items-center">
                   <Star className="w-3.5 h-3.5 fill-brand-yellow mr-1" /> 4.9 / 5
                 </span>
-                <span className="text-brand-gray/80">• 385+ Google Reviews</span>
+                <span className="text-brand-gray/80">• 103 Google Reviews</span>
               </div>
             </a>
           </div>
