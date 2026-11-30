@@ -105,7 +105,7 @@ export default function Header({ onAdminToggle, onNavigateAirport, onNavigateLoc
                 className="text-base sm:text-lg font-black tracking-tight logo-text-yuva leading-none"
                 style={{ color: theme === 'light' ? '#0B0F19' : '#FFFFFF' }}
               >
-                YUVA CALL TAXI<span className="text-brand-yellow text-glow-yellow">-HOSUR</span>
+                yuvacabs<span className="text-brand-yellow text-glow-yellow"> - Yuva Call Taxi- Hosur</span>
               </span>
               <span className="text-[9px] text-brand-silver font-extrabold uppercase tracking-widest mt-0.5 opacity-80">
                 Taxi Service in Hosur • 24/7 Cabs Near Me
