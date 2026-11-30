@@ -1,9 +1,15 @@
 import { Helmet } from 'react-helmet-async';
 
 const keywords = [
-  // Google Ads Top Searches (Ranked by Impressions)
-  "Call Taxi Hosur",
+  // Top Priority Keywords
+  "Taxi Near Me",
+  "Call Taxi Near Me",
+  "Cabs Near Me",
+  "Taxi Service",
+  "Cab Service",
+  "Red Taxi",
   "Red Taxi Hosur",
+  "Call Taxi Hosur",
   "Best Taxi Hosur",
   "Call Taxi in Hosur",
   "Hosur Call Taxi",
@@ -12,11 +18,9 @@ const keywords = [
   "Taxi in Hosur",
   "Best Call Taxi Hosur",
   "Taxi Hosur",
-  "Taxi Near Me",
   "Hosur Cabs",
   "Call Taxi",
   "Hosur Call Taxi Number",
-  "Call Taxi Near Me",
   "Cab Booking Hosur",
   "Hosur Taxi Service",
   "Taxi Service in Hosur",
@@ -332,11 +336,11 @@ export default function LocalTaxiSEO() {
   return (
     <Helmet>
       {/* High-Intent Primary Ranking Title */}
-      <title>Call Taxi Hosur | Taxi Service in Hosur from ₹150 - Yuva Cabs</title>
-      <meta name="title" content="Call Taxi Hosur | Taxi Service in Hosur from ₹150 - Yuva Cabs" />
+      <title>Taxi Near Me, Call Taxi Near Me, Cabs Near Me - Local Taxi Hosur</title>
+      <meta name="title" content="Taxi Near Me, Call Taxi Near Me, Cabs Near Me - Local Taxi Hosur" />
       <meta
         name="description"
-        content="Need a taxi in Hosur? Call +91 99442 71322 for instant 5-10 min pickup! 24/7 Call Taxi Hosur from ₹150. Cabs at Railway Station, Bus Stand, SIPCOT & Bathalapalli."
+        content="Looking for taxi near me, call taxi near me, or cabs near me in Hosur? Call Yuva Cabs +91 99442 71322 for instant 5-10 min pickup from ₹150. 24/7 cab service & taxi service across Hosur."
       />
       <meta name="keywords" content={keywords.join(', ')} />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />

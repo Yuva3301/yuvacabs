@@ -64,6 +64,13 @@ export default function OutstationTaxiSEO() {
           "https://www.instagram.com/yuva_call_taxi_70?stkn=djVpOHU4aGhjcG1j",
           "https://www.facebook.com/share/1BwH4m16r9/"
         ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "103",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Dinnur Main Road, Jeeva Nagar",

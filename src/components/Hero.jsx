@@ -239,7 +239,7 @@ export default function Hero() {
           >
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
             <span className="text-white font-extrabold uppercase tracking-wider text-[11px]">
-              Hosur Call Taxi • 24/7 Taxi Service &amp; Cab Booking
+              Taxi Near Me • Call Taxi Near Me • 24/7 Cab Service
             </span>
             <span className="text-brand-silver/40 hidden sm:inline">•</span>
             <a href="tel:+919944271322" className="flex items-center space-x-1 text-brand-yellow hover:underline font-black">
@@ -256,10 +256,10 @@ export default function Hero() {
             className="text-4xl sm:text-6xl md:text-7xl lg:text-[3.8rem] font-black tracking-tight text-brand-white leading-[1.1] text-left"
           >
             <span className="text-xs sm:text-sm font-extrabold text-brand-yellow uppercase tracking-widest block mb-2">
-              24 Hours Call Taxi in Hosur • Taxi Near Me
+              Taxi Near Me • Call Taxi Near Me • Cabs Near Me
             </span>
-            <span className="text-brand-yellow">Call Taxi in Hosur</span>
-            <span className="text-white text-3xl sm:text-4xl md:text-5xl block mt-1">Yuva Call Taxi</span>
+            <span className="text-brand-yellow">Taxi Service &amp; Cab Service</span>
+            <span className="text-white text-3xl sm:text-4xl md:text-5xl block mt-1">Yuva Call Taxi Hosur</span>
             <a
               href="tel:+919944271322"
               className="text-transparent bg-clip-text bg-gradient-to-r from-brand-yellow via-amber-300 to-brand-gold text-glow-yellow hover:opacity-90 inline-block mt-2 text-2xl sm:text-3xl md:text-4xl"

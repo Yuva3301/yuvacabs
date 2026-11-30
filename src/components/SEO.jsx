@@ -2,9 +2,16 @@ import { Helmet } from 'react-helmet-async';
 
 export default function SEO() {
   const targetKeywords = [
-    // Top Priority High-Intent Keywords (Google Ads Top Searches - Ranked by Impressions)
-    "Call Taxi Hosur",
+    // Top Priority High-Intent Money & Location Keywords
+    "Taxi Near Me",
+    "Call Taxi Near Me",
+    "Taxi Service",
+    "Cabs Near Me",
+    "Red Taxi",
     "Red Taxi Hosur",
+    "Cab Service",
+    "Hosur Cab Service",
+    "Call Taxi Hosur",
     "Best Taxi Hosur",
     "Call Taxi in Hosur",
     "Hosur Call Taxi",
@@ -13,22 +20,18 @@ export default function SEO() {
     "Taxi in Hosur",
     "Best Call Taxi Hosur",
     "Taxi Hosur",
-    "Taxi Near Me",
     "Hosur Cabs",
     "Call Taxi",
     "Hosur Call Taxi Number",
-    "Call Taxi Near Me",
     "Cab Booking Hosur",
     "Hosur Taxi Service",
     "Taxi Service in Hosur",
     "Rapido Office Near Me",
-    "Hosur Cab Service",
     "Yuva Call Taxi",
     "Yuva Call Taxi Hosur",
     "Taxi Service-Hosur",
     "24 Hours Call Taxi in Hosur",
     "Hosur Taxi Number",
-    "Cabs Near Me",
     "Local Taxi Service in Hosur",
     "Local Cab Booking Hosur",
     "Airport Taxi in Hosur",
@@ -42,7 +45,6 @@ export default function SEO() {
     "Bagalur Taxi Service",
     "Dinnur Call Taxi",
     "Jeeva Nagar Taxi Service",
-    "Yuva Call Taxi Hosur",
     "Yuva Cabs Hosur",
     "Swift Dzire Taxi Hosur",
     "Innova Crysta Rental in Hosur",
@@ -85,7 +87,20 @@ export default function SEO() {
           "Yuva Call Taxi Hosur"
         ],
         "keywords": targetKeywords.join(", "),
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "103",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
         "serviceType": [
+          "Taxi Near Me",
+          "Call Taxi Near Me",
+          "Taxi Service",
+          "Cabs Near Me",
+          "Red Taxi Hosur Alternative",
+          "Cab Service",
           "Call Taxi in Hosur",
           "Taxi Service in Hosur",
           "Local Taxi Service in Hosur",
@@ -318,9 +333,9 @@ export default function SEO() {
   return (
     <Helmet>
       {/* Primary HTML Meta Tags */}
-      <title>Yuva Call Taxi-Hosur|24/7 Hosur Taxi Service +919944271322</title>
-      <meta name="title" content="Yuva Call Taxi-Hosur|24/7 Hosur Taxi Service +919944271322" />
-      <meta name="description" content="Yuva Call Taxi (+91 99442 71322) - 24/7 Call Taxi &amp; Cab Service in Hosur. Best Taxi Service in Hosur for local cabs from ₹150, airport taxi ₹2,200 &amp; outstation drop cabs. Fast 5-10 min pickup." />
+      <title>Taxi Near Me, Call Taxi Near Me | 24/7 Taxi Service &amp; Cab Service Hosur - Yuva Cabs</title>
+      <meta name="title" content="Taxi Near Me, Call Taxi Near Me | 24/7 Taxi Service &amp; Cab Service Hosur - Yuva Cabs" />
+      <meta name="description" content="Best Taxi Service &amp; Cab Service in Hosur (+91 99442 71322). Looking for taxi near me, call taxi near me, cabs near me, or red taxi in Hosur? 24/7 fast 5-10 min pickup from ₹150. Airport taxi ₹2,200 &amp; outstation drop cabs." />
       <meta name="keywords" content={targetKeywords.join(", ")} />
       <meta name="application-name" content="Yuva Call Taxi Hosur" />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -340,8 +355,8 @@ export default function SEO() {
       <meta property="og:type" content="business.business" />
       <meta property="og:url" content="https://www.yuvacalltaxi.com/" />
       <meta property="og:site_name" content="Yuva Call Taxi Hosur" />
-      <meta property="og:title" content="Yuva Call Taxi-Hosur|24/7 Hosur Taxi Service +919944271322" />
-      <meta property="og:description" content="Yuva Call Taxi (+91 99442 71322) - 24/7 Call Taxi &amp; Cab Service in Hosur. Best Taxi Service in Hosur for local cabs from ₹150, airport taxi ₹2,200 &amp; outstation drop cabs. Fast 5-10 min pickup." />
+      <meta property="og:title" content="Taxi Near Me, Call Taxi Near Me | 24/7 Taxi Service &amp; Cab Service Hosur - Yuva Cabs" />
+      <meta property="og:description" content="Best Taxi Service &amp; Cab Service in Hosur (+91 99442 71322). Looking for taxi near me, call taxi near me, cabs near me, or red taxi in Hosur? 24/7 fast 5-10 min pickup from ₹150. Airport taxi ₹2,200 &amp; outstation drop cabs." />
       <meta property="og:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta property="og:locale:alternate" content="ta_IN" />
@@ -355,8 +370,8 @@ export default function SEO() {
       {/* Twitter */}
       <meta property="twitter:card" content="summary_large_image" />
       <meta property="twitter:url" content="https://www.yuvacalltaxi.com/" />
-      <meta property="twitter:title" content="Yuva Call Taxi-Hosur|24/7 Hosur Taxi Service +919944271322" />
-      <meta property="twitter:description" content="Yuva Call Taxi (+91 99442 71322) - 24/7 Call Taxi &amp; Cab Service in Hosur. Best Taxi Service in Hosur for local cabs from ₹150, airport taxi ₹2,200 &amp; outstation drop cabs. Fast 5-10 min pickup." />
+      <meta property="twitter:title" content="Taxi Near Me, Call Taxi Near Me | 24/7 Taxi Service &amp; Cab Service Hosur - Yuva Cabs" />
+      <meta property="twitter:description" content="Best Taxi Service &amp; Cab Service in Hosur (+91 99442 71322). Looking for taxi near me, call taxi near me, cabs near me, or red taxi in Hosur? 24/7 fast 5-10 min pickup from ₹150. Airport taxi ₹2,200 &amp; outstation drop cabs." />
       <meta property="twitter:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
 
       {/* Structured Data: LocalBusiness, TaxiService, FAQPage, BreadcrumbList */}
