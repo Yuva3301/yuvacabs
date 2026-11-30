@@ -7,17 +7,15 @@ export default function Footer({ onAdminToggle, onNavigateAirport, onNavigateLoc
     { name: 'Bangalore Airport Taxi', href: '/airport-taxi', isAirport: true },
     { name: 'Local Taxi Hosur', href: '/local-taxi', isLocal: true },
     { name: 'Outstation Drop Taxi', href: '/outstation-taxi', isOutstation: true },
-    { name: 'Services', href: '#services' },
-    { name: 'Pricing', href: '#pricing' },
-    { name: 'Why Us', href: '#why-us' },
+    { name: 'Pricing Fares', href: '#pricing' },
+    { name: 'Our Fleet', href: '#about' },
   ];
 
   const secondaryLinks = [
     { name: 'About Yuva Call Taxi', href: '#about' },
-    { name: 'Client Reviews', href: '#testimonials' },
-    { name: 'Travel FAQs', href: '#faq' },
-    { name: 'Book Now', href: '#contact' },
+    { name: 'Book A Cab', href: '#contact' },
     { name: 'BLR Airport Drop Rates', href: '/airport-taxi#route-pricing', isAirport: true },
+    { name: 'Outstation Cab Rates', href: '/outstation-taxi#rates', isOutstation: true },
   ];
 
   const handleLinkClick = (e, link) => {

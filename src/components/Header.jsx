@@ -20,9 +20,8 @@ export default function Header({ onAdminToggle, onNavigateAirport, onNavigateLoc
     { name: 'Airport Taxi', href: '/airport-taxi', isAirport: true },
     { name: 'Local Taxi', href: '/local-taxi', isLocal: true },
     { name: 'Outstation Taxi', href: '/outstation-taxi', isOutstation: true },
-    { name: 'Services', href: '#services' },
     { name: 'Pricing', href: '#pricing' },
-    { name: 'Why Us', href: '#why-us' },
+    { name: 'About Fleet', href: '#about' },
     { name: 'Contact', href: '#contact' },
   ];
 

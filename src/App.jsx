@@ -3,16 +3,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import SEO from './components/SEO';
 import Header from './components/Header';
 import Hero from './components/Hero';
-import WhyChooseUs from './components/WhyChooseUs';
-import Services from './components/Services';
 import Pricing from './components/Pricing';
 import About from './components/About';
 import FloatingCTA from './components/FloatingCTA';
 import Footer from './components/Footer';
 
 // Code-split heavy secondary pages and below-the-fold modules for sub-second mobile load
-const Testimonials = lazy(() => import('./components/Testimonials'));
-const FAQ = lazy(() => import('./components/FAQ'));
 const Contact = lazy(() => import('./components/Contact'));
 const AdminDashboard = lazy(() => import('./components/AdminDashboard'));
 const AirportTaxiPage = lazy(() => import('./components/AirportTaxiPage'));
@@ -170,13 +166,9 @@ export default function App() {
           {/* Page Sections */}
           <main id="main-content">
             <Hero />
-            <About />
-            <Services />
             <Pricing />
-            <WhyChooseUs />
+            <About />
             <Suspense fallback={<div className="py-12 flex justify-center"><div className="w-6 h-6 border-2 border-brand-yellow border-t-transparent rounded-full animate-spin" /></div>}>
-              <Testimonials />
-              <FAQ />
               <Contact />
             </Suspense>
           </main>
