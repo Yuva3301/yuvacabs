@@ -54,10 +54,10 @@ export default function Footer({ onAdminToggle, onNavigateAirport, onNavigateLoc
             />
             <div className="flex flex-col text-left">
               <span className="text-xl font-black text-white logo-text-yuva leading-none">
-                yuvacabs<span className="text-brand-yellow text-glow-yellow"> - Yuva Call Taxi- Hosur</span>
+                YUVA CALL TAXI<span className="text-brand-yellow text-glow-yellow">- HOSUR</span>
               </span>
               <span className="text-[9px] text-brand-silver font-extrabold uppercase tracking-widest mt-1 opacity-80">
-                24/7 Taxi Service in Hosur • Cabs Near Me
+                24/7 Hosur Taxi Service • +91 99442 71322
               </span>
             </div>
           </a>

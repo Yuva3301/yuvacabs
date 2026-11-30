@@ -371,8 +371,8 @@ export default function SEO() {
   return (
     <Helmet>
       {/* Primary HTML Meta Tags */}
-      <title>yuvacabs - Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322</title>
-      <meta name="title" content="yuvacabs - Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322" />
+      <title>Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322</title>
+      <meta name="title" content="Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322" />
       <meta name="description" content="Best Taxi Service &amp; Cab Service in Hosur (+91 99442 71322). Looking for taxi near me, call taxi near me, cabs near me, or red taxi in Hosur? 24/7 fast 5-10 min pickup from ₹150. Airport taxi ₹2,200 &amp; outstation drop cabs." />
       <meta name="keywords" content={targetKeywords.join(", ")} />
       <meta name="application-name" content="Yuva Call Taxi Hosur" />
@@ -397,7 +397,7 @@ export default function SEO() {
       <meta property="og:type" content="business.business" />
       <meta property="og:url" content="https://www.yuvacalltaxi.com/" />
       <meta property="og:site_name" content="Yuva Call Taxi Hosur" />
-      <meta property="og:title" content="yuvacabs - Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322" />
+      <meta property="og:title" content="Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322" />
       <meta property="og:description" content="Best Taxi Service &amp; Cab Service in Hosur (+91 99442 71322). Looking for taxi near me, call taxi near me, cabs near me, or red taxi in Hosur? 24/7 fast 5-10 min pickup from ₹150. Airport taxi ₹2,200 &amp; outstation drop cabs." />
       <meta property="og:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
       <meta property="og:locale" content="en_IN" />
@@ -412,7 +412,7 @@ export default function SEO() {
       {/* Twitter */}
       <meta property="twitter:card" content="summary_large_image" />
       <meta property="twitter:url" content="https://www.yuvacalltaxi.com/" />
-      <meta property="twitter:title" content="yuvacabs - Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322" />
+      <meta property="twitter:title" content="Yuva Call Taxi- Hosur | 24/7 Hosur Taxi Service +919944271322" />
       <meta property="twitter:description" content="Best Taxi Service &amp; Cab Service in Hosur (+91 99442 71322). Looking for taxi near me, call taxi near me, cabs near me, or red taxi in Hosur? 24/7 fast 5-10 min pickup from ₹150. Airport taxi ₹2,200 &amp; outstation drop cabs." />
       <meta property="twitter:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
 

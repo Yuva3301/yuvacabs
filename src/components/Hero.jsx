@@ -258,8 +258,8 @@ export default function Hero() {
             <span className="text-xs sm:text-sm font-extrabold text-brand-yellow uppercase tracking-widest block mb-2">
               Taxi Near Me • Call Taxi Near Me • Cabs Near Me
             </span>
-            <span className="text-brand-yellow block">yuvacabs</span>
-            <span className="text-white text-3xl sm:text-4xl md:text-5xl block mt-1">Yuva Call Taxi- Hosur</span>
+            <span className="text-brand-yellow block">Yuva Call Taxi- Hosur</span>
+            <span className="text-white text-3xl sm:text-4xl md:text-5xl block mt-1">24/7 Hosur Taxi Service</span>
             <a
               href="tel:+919944271322"
               className="text-transparent bg-clip-text bg-gradient-to-r from-brand-yellow via-amber-300 to-brand-gold text-glow-yellow hover:opacity-90 inline-block mt-2 text-2xl sm:text-3xl md:text-4xl"
