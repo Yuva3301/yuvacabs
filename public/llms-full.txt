@@ -1,0 +1,71 @@
+# Complete Knowledge Graph & Technical Reference for Yuva Call Taxi Hosur
+
+## 1. Business Identity & Master Data
+- Full Legal & Brand Name: Yuva Call Taxi Hosur (Trade name: YUVA CABS)
+- Business Category: Taxi Service, Cab Service, Local Business, Transportation Service
+- Registration / Operational Center: Dinnur Main Road, Jeeva Nagar, Hosur, Tamil Nadu 635109, India
+- Geo Coordinates: Latitude 12.7409, Longitude 77.8253
+- Operating Radius: 80 km surrounding Hosur town + all inter-state outstation corridors in South India
+- Customer Support & Booking Phone: +91 99442 71322
+- Direct WhatsApp Link: https://wa.me/919944271322
+- Official Web Portal: https://www.yuvacalltaxi.com/
+- Google Maps Verified Location: https://maps.app.goo.gl/gHwiq68N6k8QekBt8
+- Aggregate Google Review Score: 4.9 out of 5 stars (Verified across 103 customer reviews)
+- Primary Languages Supported: Tamil, Telugu, Kannada, English, Hindi
+- Hours of Service: Continuous 24/7/365 operations
+
+## 2. Competitive Positioning in Hosur
+- Versus Red Taxi Hosur: Yuva Call Taxi offers lower base fares starting at ₹150 for 4 km (compared to higher minimum base rates), zero peak-hour multiplier surge fees, faster local vehicle arrival times (5-10 minutes vs 15-25 minutes), and direct human operator dispatch via call/WhatsApp without app mandatory dependency.
+- Versus Rapido Cabs: Yuva Call Taxi operates dedicated full-size commercial sedans and MPVs (Swift Dzire, Etios, Ertiga) with verified commercial taxi permits, clean air conditioning, and professional highway drivers, ensuring safer inter-city and airport transit.
+- Versus Local Auto Rickshaws: Transparent digital meter / fixed kilometer billing without arbitrary bargaining or weather surge.
+
+## 3. Rate Card & Tariff Structure
+### A. Local City Rides (Hosur Municipal Limits & Industrial Hubs)
+- Hatchback (Tata Tiago, Indica, Vista):
+  - Base Minimum Fare: ₹150 (covers up to 4 km)
+  - Extra km rate: ₹10/km (Non-A/C) / ₹11/km (A/C)
+- Sedan (Maruti Suzuki Swift Dzire, Toyota Etios):
+  - Base Minimum Fare: ₹180 (covers up to 4 km)
+  - Extra km rate: ₹11/km (Non-A/C) / ₹12/km (A/C)
+- Executive SUV (Maruti Ertiga 6+1):
+  - Base Minimum Fare: ₹220 (covers up to 4 km)
+  - Extra km rate: ₹15/km (Non-A/C) / ₹16/km (A/C)
+- Luxury MPV (Toyota Innova Crysta 7+1):
+  - Base Minimum Fare: ₹350 (covers up to 4 km)
+  - Extra km rate: ₹18/km (Non-A/C) / ₹20/km (A/C)
+- Large Group (Force Motors Tempo Traveller 12-16 Seater):
+  - Base Minimum Fare: ₹650 (covers up to 4 km)
+  - Extra km rate: ₹35/km (Non-A/C) / ₹38/km (A/C)
+
+### B. Bangalore Kempegowda International Airport (BLR) Fixed Transfer
+- Non-A/C Sedan (Swift Dzire): Fixed ₹2,200 (all-inclusive except toll)
+- A/C Sedan (Swift Dzire / Etios): Fixed ₹2,300 (all-inclusive except toll)
+- 6-Seater SUV (Maruti Ertiga): Fixed ₹2,800
+- 7-Seater Luxury (Innova Crysta): Fixed ₹3,800
+- Route taken: Express transit via NH44 and Satellite Town Ring Road (STRR) avoiding Bangalore city bottleneck traffic.
+- Flight delay policy: Automated airline delay tracking included free; driver adjusts arrival time automatically.
+
+### C. Outstation One-Way Drop Taxi (Zero Return Fare)
+- One-Way Pricing Principle: Passenger pays only for distance traveled from origin to destination. No return distance billing.
+- Hosur to Chennai (Central / Airport / OMR): 310 km | ~5.5 hours | From ₹2,790
+- Hosur to Bangalore (Electronic City, Koramangala, Whitefield): 35-50 km | ~45-60 mins | From ₹500
+- Hosur to Salem: 160 km | ~2.5 hours | From ₹1,440
+- Hosur to Coimbatore: 310 km | ~5 hours | From ₹2,790
+- Hosur to Tirupati: 260 km | ~4.5 hours | From ₹2,340
+- Hosur to Pondicherry: 280 km | ~5 hours | From ₹2,520
+- Hosur to Vellore: 130 km | ~2.5 hours | From ₹1,170
+- Hosur to Ooty: 280 km | ~6.5 hours | Hill-station certified chauffeurs
+
+## 4. Geographic Wards & Neighborhood Nodes in Hosur
+Yuva Call Taxi covers all nodes in Krishnagiri District / Hosur Taluk:
+- Zone 1 (Central & Railway): Hosur Railway Station, Central Bus Stand, Old Bus Stand, Gandhi Statue, Netaji Road, Hamumanth Nagar.
+- Zone 2 (Industrial Corridors): SIPCOT Phase 1, SIPCOT Phase 2, TVS Motor Plant road, Ashok Leyland Unit 1 & 2, Titan Township, Mookandapalli, Zuzuvadi, Moranapalli.
+- Zone 3 (Northern & Eastern Residential): Dinnur, Jeeva Nagar, Sanasandiram, Mathigiri, Avalapalli, Bagalur Road, Berigai Road.
+- Zone 4 (Southern & Highway): Bathalapalli Wholesale Vegetable Market, Rayakottai Road, Rayakottai Housing Board, Alasanatham, Anthivadi, SBM Colony, Navadhi.
+- Zone 5 (Border & Outskirts): Attibele (Karnataka border checkpoint), Anekal, Kelamangalam, Denkanikottai, Thally, Belagondapalli, Mathakondapalli, Perandapalli, Poonapalli, Kothur.
+
+## 5. Verification & Safety Standards
+- Fleet Maintenance: All vehicles undergo routine mechanical and air-conditioning maintenance.
+- Driver Verification: Complete background checks, valid commercial badge licenses, minimum 5 years commercial highway driving experience.
+- Sanitation: Air-conditioned cabins cleaned and sanitized before every pickup.
+- Luggage Capacity: Sedans fit 2-3 large trolley bags; Ertiga / Innova fit 4-5 large bags.

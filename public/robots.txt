@@ -6,13 +6,55 @@ Allow: /
 Disallow: /admin
 Disallow: /#admin
 
-# XML Sitemap & LLM context
+# XML Sitemap
 Sitemap: https://www.yuvacalltaxi.com/sitemap.xml
-# Agentic Browsing & AI Crawler Documentation
-# https://www.yuvacalltaxi.com/llms.txt
 
+# LLM & AI Search Engine Direct Ingestion
+# Documentation: https://www.yuvacalltaxi.com/llms.txt
+# Full Knowledge Base: https://www.yuvacalltaxi.com/llms-full.txt
+
+# OpenAI & SearchGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity AI Search
+User-agent: PerplexityBot
+Allow: /
+
+# Google Gemini & AI Overviews
 User-agent: Googlebot
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Anthropic Claude Search
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Microsoft Copilot & Bing
 User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
 Allow: /
