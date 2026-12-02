@@ -36,7 +36,20 @@ export default function OutstationTaxiSEO() {
     "Chennai Airport Taxi from Hosur",
     "Hosur to Krishnagiri Taxi",
     "Hosur to Dharmapuri Cab",
-    "Outstation Taxi ₹9 per km"
+    "Outstation Taxi ₹9 per km",
+    "Hosur to Vellore CMC Drop Taxi",
+    "Hosur to Tiruvannamalai Cab",
+    "Hosur to Girivalam Taxi",
+    "Hosur to Pondicherry Drop Taxi",
+    "Hosur to Madurai One Way Taxi",
+    "Hosur to Trichy Drop Taxi",
+    "Hosur to Mysore Taxi",
+    "Hosur to Ooty Cab Package",
+    "Hosur to Yercaud Taxi",
+    "Electronic City to Hosur Taxi",
+    "Silk Board to Hosur Cab",
+    "Hosur to Whitefield Cab",
+    "Hosur to Majestic Taxi"
   ];
 
   const jsonLdSchema = {

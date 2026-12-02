@@ -53,14 +53,16 @@
 - Hosur to Coimbatore: 310 km | ~5 hours | From ₹2,790
 - Hosur to Tirupati: 260 km | ~4.5 hours | From ₹2,340
 - Hosur to Pondicherry: 280 km | ~5 hours | From ₹2,520
-- Hosur to Vellore: 130 km | ~2.5 hours | From ₹1,170
+- Hosur to Vellore CMC & VIT: 165 km | ~3 hours | From ₹1,485
+- Hosur to Tiruvannamalai (Girivalam): 155 km | ~3 hours | From ₹1,395
+- Hosur to Mysore / Yercaud / Trichy / Madurai: One-way & round-trip packages from ₹9/km
 - Hosur to Ooty: 280 km | ~6.5 hours | Hill-station certified chauffeurs
 
 ## 4. Geographic Wards & Neighborhood Nodes in Hosur
 Yuva Call Taxi covers all nodes in Krishnagiri District / Hosur Taluk:
-- Zone 1 (Central & Railway): Hosur Railway Station, Central Bus Stand, Old Bus Stand, Gandhi Statue, Netaji Road, Hamumanth Nagar.
-- Zone 2 (Industrial Corridors): SIPCOT Phase 1, SIPCOT Phase 2, TVS Motor Plant road, Ashok Leyland Unit 1 & 2, Titan Township, Mookandapalli, Zuzuvadi, Moranapalli.
-- Zone 3 (Northern & Eastern Residential): Dinnur, Jeeva Nagar, Sanasandiram, Mathigiri, Avalapalli, Bagalur Road, Berigai Road.
+- Zone 1 (Central, Hospitals & Temples): Hosur Railway Station, Central Bus Stand, Old Bus Stand, Gandhi Statue, Netaji Road, Shanthi Nagar, Nehru Nagar, Kauvery Hospital Hosur, Gunam Hospital, St. Peters Medical College, Hosur Govt Hospital, Chandira Choodeswarar Temple.
+- Zone 2 (Industrial & IT Corridors): SIPCOT Phase 1, SIPCOT Phase 2, TVS Motor Plant road, Ashok Leyland Unit 1 & 2, Titan Township, TVS Nagar, Elcot IT Park Hosur, Mookandapalli, Zuzuvadi, Moranapalli, Adhiyamaan College (ACE).
+- Zone 3 (Northern & Eastern Residential): Dinnur, Jeeva Nagar, Sanasandiram, Mathigiri, Avalapalli HUDCO Colony, TNHB Phase 1 & Phase 2, Bagalur Road, Berigai Road.
 - Zone 4 (Southern & Highway): Bathalapalli Wholesale Vegetable Market, Rayakottai Road, Rayakottai Housing Board, Alasanatham, Anthivadi, SBM Colony, Navadhi.
 - Zone 5 (Border & Outskirts): Attibele (Karnataka border checkpoint), Anekal, Kelamangalam, Denkanikottai, Thally, Belagondapalli, Mathakondapalli, Perandapalli, Poonapalli, Kothur.
 

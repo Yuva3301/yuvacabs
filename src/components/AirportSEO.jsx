@@ -25,6 +25,12 @@ export default function AirportSEO() {
     "Krishnagiri to Bangalore Airport Cab",
     "Rayakottai to Bangalore Airport Taxi",
     "Denkanikottai to Bangalore Airport Taxi",
+    "Early Morning Airport Taxi Hosur",
+    "Bangalore Airport to Hosur Drop Taxi",
+    "Hosur to BLR Airport Cab Price",
+    "Mookandapalli to Bangalore Airport Taxi",
+    "Titan Township to Bangalore Airport Taxi",
+    "Mathigiri to Bangalore Airport Taxi",
     "Yuva Call Taxi Hosur",
     "Yuva Cabs Hosur"
   ];

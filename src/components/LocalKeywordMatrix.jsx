@@ -97,6 +97,76 @@ export default function LocalKeywordMatrix() {
       highlight: 'Affordable Rates',
       desc: '24/7 local taxi booking for residents of Jeeva Nagar, Mathigiri, and Kelamangalam Road. Reliable drivers and clean cars.'
     },
+    {
+      id: 'local-mookandapalli-zuzuvadi',
+      category: 'local',
+      keyword: 'Mookandapalli & Zuzuvadi Call Taxi',
+      title: 'Mookandapalli, MM Nagar & Zuzuvadi Border Cabs',
+      route: 'Mookandapalli / Zuzuvadi ⇄ Hosur Town / Attibele / Electronic City',
+      pickupTime: '5 - 8 Mins Pickup',
+      distance: 'Industrial & Border Hub',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'Hatchback, Sedan & SUV',
+      badge: 'NH44 Border Belt',
+      highlight: '5-Min Dispatch',
+      desc: 'Fast 24/7 call taxi near Mookandapalli, MM Nagar, and Zuzuvadi. Quick pickups for factory engineers, Attibele border crossings, and Electronic City commutes.'
+    },
+    {
+      id: 'local-titan-tvs',
+      category: 'local',
+      keyword: 'Titan Township & TVS Nagar Taxi Hosur',
+      title: 'Titan Township, TVS Nagar & Ashok Leyland Belt Cabs',
+      route: 'Titan Township / TVS Nagar ⇄ Hosur Railway Station / BLR Airport',
+      pickupTime: '5 - 10 Mins Pickup',
+      distance: 'Corporate & Township Hub',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'Dzire, Etios, Ertiga & Innova',
+      badge: 'Corporate Priority',
+      highlight: 'Executive Cabs',
+      desc: 'Dedicated executive and family cabs in Titan Township, TVS Nagar, and Mathigiri industrial belt. Monthly corporate cab packages and 24/7 airport drops available.'
+    },
+    {
+      id: 'local-elcot-moranapalli',
+      category: 'local',
+      keyword: 'Elcot IT Park & Moranapalli Taxi Service',
+      title: 'Hosur IT Park (Elcot SEZ) & Moranapalli Industrial Cabs',
+      route: 'Elcot IT Park / Moranapalli ⇄ Hosur Bus Stand / Bangalore',
+      pickupTime: '5 - 10 Mins Pickup',
+      distance: 'IT & SEZ Corridor',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'AC Sedan, Ertiga & Tempo Traveller',
+      badge: 'IT & SEZ Hub',
+      highlight: 'Zero Surge Fare',
+      desc: 'On-time cabs for Elcot IT Park Hosur and Moranapalli industrial units. Available 24/7 for shift pickups, client visits, and direct Bangalore IT corridor drops.'
+    },
+    {
+      id: 'local-hospitals-hosur',
+      category: 'local',
+      keyword: 'Kauvery Hospital & Gunam Hospital Hosur Taxi',
+      title: 'Kauvery Hospital, Gunam & St. Peters Medical College Cabs',
+      route: 'Hosur Hospitals ⇄ Railway Station / Bus Stand / Home Pickup',
+      pickupTime: '3 - 5 Mins Pickup',
+      distance: '24/7 Medical Emergency',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'Clean AC Hatchback, Sedan & SUV',
+      badge: '24/7 Hospital Priority',
+      highlight: 'Instant Medical Cab',
+      desc: 'Priority 24/7 call taxi for Kauvery Hospital Hosur, Gunam Hospital, St. Peters Medical College, and Hosur Government Hospital. Polite drivers and sanitized AC cars.'
+    },
+    {
+      id: 'local-college-temple',
+      category: 'local',
+      keyword: 'Adhiyamaan College & Temple Taxi Hosur',
+      title: 'Adhiyamaan College (ACE) & Chandira Choodeswarar Temple Cabs',
+      route: 'ACE Campus / Hill Temple ⇄ Hosur Bus Stand / Railway Station',
+      pickupTime: '5 - 8 Mins Pickup',
+      distance: 'Campus & Heritage Hub',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'Hatchback, Sedan & Ertiga',
+      badge: 'Campus & Temple Hub',
+      highlight: 'Family Friendly',
+      desc: 'Safe call taxi for Adhiyamaan College of Engineering (ACE) students, parents, and devotees visiting Arulmigu Chandira Choodeswarar Temple in Hosur.'
+    },
 
     // --- 2. HOSUR COLONIES, NEIGHBORHOODS & NEARBY TOWNS (USER REQUESTED LOCATIONS) ---
     {
@@ -323,6 +393,34 @@ export default function LocalKeywordMatrix() {
       highlight: 'Fast Local Pickup',
       desc: 'Fast 24/7 residential call taxi in Muneeswar Nagar. Affordable rates starting from ₹150 with verified, courteous local drivers.'
     },
+    {
+      id: 'local-shanthi-nehru-nagar',
+      category: 'neighborhoods',
+      keyword: 'Shanthi Nagar & Nehru Nagar Call Taxi Hosur',
+      title: 'Shanthi Nagar, Nehru Nagar & Gandhi Statue Cabs',
+      route: 'Shanthi Nagar / Nehru Nagar ⇄ Hosur Railway Station / Market',
+      pickupTime: '5 - 8 Mins Pickup',
+      distance: 'Central Residential Zone',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'Hatchback & AC Sedan',
+      badge: 'Central Hosur',
+      highlight: 'Fast Doorstep Pickup',
+      desc: '24/7 call taxi booking in Shanthi Nagar, Nehru Nagar, and Kamaraj Colony. Immediate doorstep pickup for shopping, clinic visits, and midnight railway station drops.'
+    },
+    {
+      id: 'local-tnhb-hudco',
+      category: 'neighborhoods',
+      keyword: 'TNHB Phase 1 & 2 / HUDCO Colony Taxi Hosur',
+      title: 'TNHB Phase 1 & 2, Avalapalli HUDCO Colony Cabs',
+      route: 'TNHB / HUDCO Colony ⇄ Hosur Bus Stand / SIPCOT / BLR Airport',
+      pickupTime: '5 - 8 Mins Pickup',
+      distance: 'Housing Board Zone',
+      fare: 'Starts @ ₹150 (4 KM Min)',
+      fleet: 'Hatchback, Sedan & Ertiga',
+      badge: 'HUDCO & TNHB Hub',
+      highlight: 'Zero Surge Pricing',
+      desc: 'Reliable call taxi in TNHB Phase 1, Phase 2, and Avalapalli HUDCO Colony. Clean AC cars ready 24 hours for daily commutes, family outings, and airport drops.'
+    },
 
     // --- 3. OUTSTATION & DROP TAXI KEYWORDS ---
     {
@@ -395,6 +493,62 @@ export default function LocalKeywordMatrix() {
       highlight: 'Temple Specialist',
       desc: 'Complete Tirupati Balaji pilgrimage cab packages with temple wait-time included and safe highway driving.'
     },
+    {
+      id: 'outstation-vellore-cmc',
+      category: 'outstation',
+      keyword: 'Hosur to Vellore CMC Drop Taxi',
+      title: 'Hosur → Vellore CMC Hospital & VIT University Cabs',
+      route: 'Hosur → Vellore CMC / Katpadi / VIT via Krishnagiri NH48',
+      pickupTime: 'Immediate / 15 Mins',
+      distance: '165 KM (3 Hrs)',
+      fare: 'Starts @ ₹9/KM (One-Way Drop)',
+      fleet: 'Swift Dzire, Etios, Ertiga & Innova',
+      badge: 'Medical & Campus Route',
+      highlight: 'Zero Return Fare',
+      desc: 'Dedicated one-way drop and same-day return taxi from Hosur to Vellore CMC Hospital and VIT. Comfortable AC cars for patients and families with early morning pickup.'
+    },
+    {
+      id: 'outstation-tiruvannamalai',
+      category: 'outstation',
+      keyword: 'Hosur to Tiruvannamalai & Girivalam Taxi',
+      title: 'Hosur → Tiruvannamalai Arunachaleswarar Temple Cabs',
+      route: 'Hosur → Tiruvannamalai via Krishnagiri & Uthangarai',
+      pickupTime: 'Scheduled / 15 Mins',
+      distance: '155 KM (3 Hrs)',
+      fare: 'Starts @ ₹9/KM (Darshan Package)',
+      fleet: 'Sedan, Ertiga & Innova Crysta',
+      badge: 'Girivalam Pournami Special',
+      highlight: '24/7 Temple Package',
+      desc: 'Book Hosur to Tiruvannamalai one-way or Girivalam Pournami round-trip cabs with wait-time included and experienced highway chauffeurs.'
+    },
+    {
+      id: 'outstation-pondicherry-madurai',
+      category: 'outstation',
+      keyword: 'Hosur to Pondicherry, Trichy & Madurai Drop Taxi',
+      title: 'Hosur → Pondicherry / Trichy / Madurai One-Way Cabs',
+      route: 'Hosur → Pondicherry (280 KM) | Trichy (295 KM) | Madurai (390 KM)',
+      pickupTime: 'Scheduled / 15 Mins',
+      distance: '280 - 390 KM',
+      fare: 'Starts @ ₹9/KM (One-Way Only)',
+      fleet: 'Dzire, Etios, Ertiga & Innova Crysta',
+      badge: 'Zero Return Charge',
+      highlight: 'All TN Drop Taxi',
+      desc: 'Affordable one-way drop taxi from Hosur to Pondicherry, Trichy, and Madurai. Pay only for dropped kilometers with clean AC vehicles.'
+    },
+    {
+      id: 'outstation-mysore-ooty',
+      category: 'outstation',
+      keyword: 'Hosur to Mysore, Ooty & Yercaud Taxi',
+      title: 'Hosur → Mysore / Ooty / Yercaud Hill Station Packages',
+      route: 'Hosur → Mysore (175 KM) | Yercaud (190 KM) | Ooty (280 KM)',
+      pickupTime: 'Scheduled / 20 Mins',
+      distance: '175 - 280 KM',
+      fare: 'Starts @ ₹9/KM (Hill Tour Package)',
+      fleet: 'AC Sedan, Ertiga & Innova Crysta',
+      badge: 'Weekend & Hill Tour',
+      highlight: 'Hill-Certified Drivers',
+      desc: 'Family vacation and weekend tour packages from Hosur to Mysore Palace, Yercaud, and Ooty with experienced hill-driving chauffeurs.'
+    },
 
     // --- 4. AIRPORT TAXI KEYWORDS ---
     {
@@ -424,6 +578,20 @@ export default function LocalKeywordMatrix() {
       badge: 'Flight Radar Tracking',
       highlight: 'Zero Waiting Fee',
       desc: 'Hassle-free airport arrivals. Your driver tracks your flight status and waits at the pickup curb even if your flight is delayed.'
+    },
+    {
+      id: 'airport-early-morning',
+      category: 'airport',
+      keyword: 'Early Morning Airport Taxi Hosur',
+      title: '2 AM – 5 AM Midnight & Early Morning BLR Airport Cabs',
+      route: 'Mookandapalli / SIPCOT / Titan Township / Hosur → BLR Airport',
+      pickupTime: '15 Mins Prior Arrival',
+      distance: '75 - 82 KM (Via STRR)',
+      fare: 'Fixed ₹2,200 (Zero Night Surge)',
+      fleet: 'AC Swift Dzire, Etios & Ertiga',
+      badge: 'Zero Midnight Surge',
+      highlight: 'Pre-Book Confirmed',
+      desc: 'Guaranteed early-morning 2 AM, 3 AM & 4 AM cab from Hosur to Kempegowda Airport via STRR expressway. Driver details shared in advance with zero cancellation.'
     }
   ];
 
@@ -463,7 +631,7 @@ export default function LocalKeywordMatrix() {
           </h2>
 
           <p className="text-xs sm:text-sm text-brand-silver font-medium leading-relaxed max-w-2xl mx-auto">
-            Looking for a <strong className="text-white">Call Taxi Near Me</strong> in Hosur, Rayakottai, Denkanikottai, Kelamangalam, Krishnagiri, Bathalapalli, Anekal, or SBM Colony? Browse below for instant transparent fares and one-click booking.
+            Looking for a <strong className="text-white">Call Taxi Near Me</strong> in Hosur, SIPCOT, Mookandapalli, Titan Township, Kauvery Hospital, Rayakottai, Denkanikottai, or Vellore CMC? Browse below for instant transparent fares and one-click call booking.
           </p>
         </div>
 
@@ -474,7 +642,7 @@ export default function LocalKeywordMatrix() {
             <Search className="w-5 h-5 text-brand-yellow absolute left-4 top-1/2 -translate-y-1/2" />
             <input
               type="text"
-              placeholder="Search area (e.g. Rayakottai, Denkanikottai, Bathalapalli, Krishnagiri, Anekal, SBM Colony, Kelamangalam)..."
+              placeholder="Search area or route (e.g. Mookandapalli, Kauvery Hospital, Titan Township, Vellore CMC, Rayakottai)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full bg-brand-charcoal/90 border border-white/10 hover:border-brand-yellow/40 focus:border-brand-yellow rounded-2xl pl-12 pr-4 py-3.5 text-xs sm:text-sm text-white placeholder-brand-gray shadow-xl focus:outline-none transition-all"

@@ -68,7 +68,32 @@ const keywords = [
   "Berigai Call Taxi Service",
   "Mookandapalli Taxi",
   "Mathigiri Taxi Service",
-  "Yuva Cabs Hosur"
+  "Yuva Cabs Hosur",
+  "Call Taxi Hosur Phone Number",
+  "Hosur Call Taxi Contact Number",
+  "Hosur Taxi Booking Number",
+  "Local Call Taxi Near Me Hosur",
+  "Midnight Taxi Hosur",
+  "Urgent Cab Hosur",
+  "Lowest Price Call Taxi Hosur",
+  "Zuzuvadi Taxi Service",
+  "Titan Township Taxi Service",
+  "TVS Nagar Call Taxi Hosur",
+  "Shanthi Nagar Call Taxi Hosur",
+  "Nehru Nagar Taxi Hosur",
+  "TNHB Phase 1 & Phase 2 Call Taxi Hosur",
+  "HUDCO Colony Taxi Hosur",
+  "Elcot IT Park Hosur Cab",
+  "Hosur IT Park Taxi Service",
+  "Moranapalli Industrial Area Taxi",
+  "Kauvery Hospital Hosur Taxi",
+  "Gunam Hospital Call Taxi",
+  "St Peters Medical College Hosur Taxi",
+  "Hosur Government Hospital Cab",
+  "Adhiyamaan College Hosur Taxi",
+  "Chandira Choodeswarar Temple Taxi Hosur",
+  "Corporate Cab Service SIPCOT Hosur",
+  "Monthly Taxi Rental Hosur"
 ];
 
 const jsonLd = {
@@ -178,7 +203,16 @@ const jsonLd = {
         { "@type": "AdministrativeArea", "name": "Kothur" },
         { "@type": "AdministrativeArea", "name": "Muneeswar Nagar" },
         { "@type": "AdministrativeArea", "name": "Mookandapalli" },
-        { "@type": "AdministrativeArea", "name": "Mathigiri" }
+        { "@type": "AdministrativeArea", "name": "Mathigiri" },
+        { "@type": "AdministrativeArea", "name": "Zuzuvadi" },
+        { "@type": "AdministrativeArea", "name": "Titan Township" },
+        { "@type": "AdministrativeArea", "name": "TVS Nagar" },
+        { "@type": "AdministrativeArea", "name": "Shanthi Nagar" },
+        { "@type": "AdministrativeArea", "name": "Nehru Nagar" },
+        { "@type": "AdministrativeArea", "name": "TNHB Phase 1 & Phase 2" },
+        { "@type": "AdministrativeArea", "name": "HUDCO Colony" },
+        { "@type": "AdministrativeArea", "name": "Elcot IT Park Hosur" },
+        { "@type": "AdministrativeArea", "name": "Moranapalli" }
       ],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
