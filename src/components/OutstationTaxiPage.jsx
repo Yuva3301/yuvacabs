@@ -111,7 +111,7 @@ const routes = [
 ];
 
 const faqs = [
-  { q: 'How can I check the outstation taxi tariff from Hosur?', a: 'You can view our complete official rate card in the Tariff Chart section on this page for Hatchback and Sedan (Non-AC and AC), Driver Bata, and One-Way Drop (minimum 300 km, starting from Sedan ₹15/km and SUV ₹21/km).' },
+  { q: 'How can I check the outstation taxi tariff from Hosur?', a: 'You can view our complete official rate card in the Tariff Chart section on this page for One-Way Drop (minimum 300 km, starting from Sedan ₹15/km and SUV ₹21/km), Outstation per-km rates (Hatchback & Sedan, Non-AC and AC), and Driver Bata.' },
   { q: 'Do you offer one-way drop taxi from Hosur?', a: 'Yes! We specialize in one-way drop taxis (minimum 300 km) starting from ₹15/km for Sedan and ₹21/km for SUV — zero return charges. Available to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Pondicherry, Ooty, Trichy, and Madurai.' },
   { q: 'What is the distance and travel time from Hosur to Chennai?', a: 'Hosur to Chennai is approximately 310 km via the NH48 Expressway and takes around 5.5 hours. Call +91 99442 71322 for instant booking.' },
   { q: 'Do you provide daily cabs from Hosur to Bangalore?', a: 'Yes! We operate daily cabs between Hosur and Electronic City, Silk Board, Whitefield, and Majestic (35–55 km, ~45–75 min).' },
@@ -347,7 +347,7 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
         </section>
 
         {/* ── OFFICIAL TARIFF CHART ── */}
-        <TariffTable />
+        <TariffTable variant="outstation" />
 
         {/* ── FAQ ── */}
         <section className="py-16 border-b border-white/5">

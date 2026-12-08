@@ -38,7 +38,9 @@ const hourlyPackages = [
   },
 ];
 
-export default function TariffTable() {
+export default function TariffTable({ variant = 'full' }) {
+  const isOutstationOnly = variant === 'outstation';
+
   return (
     <section id="tariff" className="py-14 md:py-20 bg-[#070a11] border-b border-white/5">
       <div className="max-w-5xl mx-auto px-4">
@@ -47,15 +49,99 @@ export default function TariffTable() {
             Official Rate Card
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-brand-white mt-1">
-            Yuva Call Taxi <span className="text-brand-yellow">Tariff Chart</span>
+            {isOutstationOnly ? (
+              <>
+                One-Way &amp; Outstation <span className="text-brand-yellow">Tariff Chart</span>
+              </>
+            ) : (
+              <>
+                Yuva Call Taxi <span className="text-brand-yellow">Tariff Chart</span>
+              </>
+            )}
           </h2>
           <p className="text-xs sm:text-sm text-brand-silver mt-2">
-            Transparent Local, Hourly Rental, Bangalore Airport &amp; Outstation Rates (Non-AC &amp; AC)
+            {isOutstationOnly
+              ? 'One-Way Drop (Minimum 300 KM) & Outstation Rates (Non-AC & AC)'
+              : 'Transparent Local, Hourly Rental, Bangalore Airport & Outstation Rates (Non-AC & AC)'}
           </p>
         </div>
 
         <div className="overflow-x-auto rounded-2xl border border-white/15 bg-brand-charcoal/40 shadow-2xl">
-          <table className="w-full text-center border-collapse text-xs sm:text-sm min-w-[560px]">
+          {isOutstationOnly ? (
+            <table className="w-full text-center border-collapse text-xs sm:text-sm min-w-[520px]">
+              <thead>
+                <tr className="bg-brand-yellow text-brand-black font-black uppercase tracking-wider text-[11px] sm:text-xs">
+                  <th className="py-3 px-4 border-b border-r border-black/15">PARTICULARS</th>
+                  <th className="py-3 px-3 border-b border-r border-black/15">MINIMUM</th>
+                  <th className="py-3 px-4 border-b border-r border-black/15">SEDAN</th>
+                  <th className="py-3 px-4 border-b border-r border-black/15">SUV</th>
+                  <th className="py-3 px-4 border-b border-black/15">TRIP TYPE</th>
+                </tr>
+              </thead>
+              <tbody className="text-brand-white">
+                <tr className="bg-brand-yellow/10 font-bold">
+                  <td className="py-4 px-4 border-b-2 border-r border-white/15 font-black text-brand-yellow">
+                    ONE-WAY
+                  </td>
+                  <td className="py-4 px-3 border-b-2 border-r border-white/15 font-black">300 KM</td>
+                  <td className="py-4 px-4 border-b-2 border-r border-white/15 font-black text-brand-yellow">
+                    ₹15 / km <span className="block text-[10px] font-semibold text-brand-silver">Starts From</span>
+                  </td>
+                  <td className="py-4 px-4 border-b-2 border-r border-white/15 font-black text-brand-yellow">
+                    ₹21 / km <span className="block text-[10px] font-semibold text-brand-silver">Starts From</span>
+                  </td>
+                  <td className="py-4 px-4 border-b-2 border-white/15 font-extrabold text-emerald-400 text-xs uppercase">
+                    One-Way Drop
+                  </td>
+                </tr>
+
+                <tr className="bg-white/10 text-brand-yellow font-black uppercase tracking-wider text-[11px] sm:text-xs">
+                  <th className="py-3 px-4 border-b border-r border-white/10">PARTICULARS</th>
+                  <th className="py-3 px-3 border-b border-r border-white/10">CLASS</th>
+                  <th className="py-3 px-4 border-b border-r border-white/10">HATCH BACK</th>
+                  <th className="py-3 px-4 border-b border-r border-white/10">SEDAN</th>
+                  <th className="py-3 px-4 border-b border-white/10">NOTE</th>
+                </tr>
+
+                <tr className="hover:bg-white/[0.03] transition-colors">
+                  <td className="py-3 px-4 border-b border-r border-white/10 font-black text-brand-white">
+                    OUTSTATION
+                  </td>
+                  <td className="py-3 px-3 border-b border-r border-white/10 font-bold text-brand-silver">
+                    Non-AC
+                  </td>
+                  <td className="py-3 px-4 border-b border-r border-white/10 font-bold">₹10 / km</td>
+                  <td className="py-3 px-4 border-b border-r border-white/10 font-bold">₹11 / km</td>
+                  <td className="py-3 px-4 border-b border-white/10 text-brand-silver text-xs">Per KM</td>
+                </tr>
+                <tr className="bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
+                  <td className="py-2.5 px-4 border-b-2 border-r border-white/15 font-extrabold text-brand-yellow">
+                    AC
+                  </td>
+                  <td className="py-2.5 px-3 border-b-2 border-r border-white/15 font-bold text-brand-yellow">
+                    A/C
+                  </td>
+                  <td className="py-2.5 px-4 border-b-2 border-r border-white/15 font-black text-brand-yellow">
+                    ₹11 / km
+                  </td>
+                  <td className="py-2.5 px-4 border-b-2 border-r border-white/15 font-black text-brand-yellow">
+                    ₹12 / km
+                  </td>
+                  <td className="py-2.5 px-4 border-b-2 border-white/15 text-brand-silver text-xs">Per KM</td>
+                </tr>
+                <tr className="bg-white/[0.04] font-bold">
+                  <td className="py-3.5 px-4 border-r border-white/10 font-black text-brand-yellow">
+                    BATA
+                  </td>
+                  <td className="py-3.5 px-3 border-r border-white/10 text-brand-silver">Driver</td>
+                  <td className="py-3.5 px-4 border-r border-white/10 font-black">₹400</td>
+                  <td className="py-3.5 px-4 border-r border-white/10 font-black">₹500</td>
+                  <td className="py-3.5 px-4 text-brand-silver text-xs">Driver Bata</td>
+                </tr>
+              </tbody>
+            </table>
+          ) : (
+            <table className="w-full text-center border-collapse text-xs sm:text-sm min-w-[560px]">
             {/* Local Header */}
             <thead>
               <tr className="bg-brand-yellow text-brand-black font-black uppercase tracking-wider text-[11px] sm:text-xs">
@@ -216,6 +302,7 @@ export default function TariffTable() {
               </tr>
             </tbody>
           </table>
+          )}
         </div>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center mt-8">
