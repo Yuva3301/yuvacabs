@@ -28,15 +28,15 @@ export default function OutstationTaxiSEO() {
     "Best Outstation Cab Hosur",
     "Outstation Taxi Service Hosur",
     "Yuva Cabs Outstation",
-    "Hosur to Chennai Cab ₹9/km",
-    "Hosur to Bangalore Cab ₹10/km",
+    "Hosur to Chennai Cab",
+    "Hosur to Bangalore Cab",
     "Innova Crysta Outstation Hosur",
     "Tempo Traveller Hosur",
     "Hosur Outstation Taxi 9944271322",
     "Chennai Airport Taxi from Hosur",
     "Hosur to Krishnagiri Taxi",
     "Hosur to Dharmapuri Cab",
-    "Outstation Taxi ₹9 per km",
+    "Outstation Taxi Hosur Tariff",
     "Hosur to Vellore CMC Drop Taxi",
     "Hosur to Tiruvannamalai Cab",
     "Hosur to Girivalam Taxi",
@@ -68,7 +68,7 @@ export default function OutstationTaxiSEO() {
         "email": "bookings@yuvacalltaxi.com",
         "logo": "https://www.yuvacalltaxi.com/logo.jpg",
         "image": "https://www.yuvacalltaxi.com/logo.jpg",
-        "priceRange": "₹9 - ₹45 per km",
+        "priceRange": "₹10 - ₹12 per km",
         "currenciesAccepted": "INR",
         "paymentAccepted": "Cash, UPI, Google Pay, PhonePe, Net Banking",
         "hasMap": "https://maps.app.goo.gl/gHwiq68N6k8QekBt8",
@@ -122,14 +122,14 @@ export default function OutstationTaxiSEO() {
         "@id": "https://www.yuvacalltaxi.com/outstation-taxi#service",
         "name": "Outstation Taxi in Hosur",
         "url": "https://www.yuvacalltaxi.com/outstation-taxi",
-        "description": "Affordable outstation taxi, one-way drop cabs and round trip service from Hosur starting at ₹9/km to Chennai, Bangalore, Salem, Coimbatore, Tirupati and more. Zero return fare.",
+        "description": "Affordable outstation taxi, one-way drop cabs and round trip service from Hosur to Chennai, Bangalore, Salem, Coimbatore, Tirupati and more. Zero return fare.",
         "provider": {
           "@id": "https://www.yuvacalltaxi.com/#localbusiness"
         },
         "telephone": "+919944271322",
         "image": "https://www.yuvacalltaxi.com/logo.jpg",
         "logo": "https://www.yuvacalltaxi.com/logo.jpg",
-        "priceRange": "₹9 - ₹18 per km",
+        "priceRange": "₹10 - ₹12 per km",
         "currenciesAccepted": "INR",
         "paymentAccepted": "Cash, UPI, Card",
         "contactPoint": {
@@ -164,17 +164,11 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Chennai One Way Drop Taxi",
-              "description": "One-way drop taxi from Hosur to Chennai. Distance: 310km, Duration: ~5.5 hours. Affordable outstation cab at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "2790",
-                "priceCurrency": "INR",
-                "unitText": "per trip (310km × ₹9/km)"
-              },
+              "description": "One-way drop taxi from Hosur to Chennai. Distance: 310km, Duration: ~5.5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Chennai Drop Taxi",
-                "description": "Comfortable one-way drop taxi from Hosur to Chennai covering 310km in approximately 5.5 hours. Available 24/7 with AC vehicles."
+                "description": "Comfortable one-way drop taxi from Hosur to Chennai covering 310km in approximately 5.5 hours. Available 24/7 with AC & Non-AC vehicles."
               },
               "availability": "https://schema.org/InStock",
               "seller": {
@@ -184,13 +178,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Bangalore Taxi",
-              "description": "Taxi from Hosur to Bangalore. Distance: 35–55km, Duration: 45–75 minutes. Quick intercity cab at ₹10/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "350",
-                "priceCurrency": "INR",
-                "unitText": "per trip (from ₹10/km)"
-              },
+              "description": "Taxi from Hosur to Bangalore. Distance: 35–55km, Duration: 45–75 minutes.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Bangalore Taxi",
@@ -204,13 +192,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Salem Drop Taxi",
-              "description": "One-way drop taxi from Hosur to Salem. Distance: 160km, Duration: ~2.5 hours. Budget outstation cab at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "1440",
-                "priceCurrency": "INR",
-                "unitText": "per trip (160km × ₹9/km)"
-              },
+              "description": "One-way drop taxi from Hosur to Salem. Distance: 160km, Duration: ~2.5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Salem Drop Taxi",
@@ -224,13 +206,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Coimbatore Cab",
-              "description": "Outstation cab from Hosur to Coimbatore. Distance: 320km, Duration: ~5.5 hours. One-way drop taxi at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "2880",
-                "priceCurrency": "INR",
-                "unitText": "per trip (320km × ₹9/km)"
-              },
+              "description": "Outstation cab from Hosur to Coimbatore. Distance: 320km, Duration: ~5.5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Coimbatore Cab",
@@ -244,13 +220,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Tirupati Pilgrimage Taxi",
-              "description": "Pilgrimage taxi from Hosur to Tirupati. Distance: 245km, Duration: ~4.5 hours. Devotional outstation cab at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "2205",
-                "priceCurrency": "INR",
-                "unitText": "per trip (245km × ₹9/km)"
-              },
+              "description": "Pilgrimage taxi from Hosur to Tirupati. Distance: 245km, Duration: ~4.5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Tirupati Pilgrimage Taxi",
@@ -264,13 +234,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Pondicherry Weekend Cab",
-              "description": "Weekend cab from Hosur to Pondicherry. Distance: 260km, Duration: ~5 hours. Scenic outstation taxi at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "2340",
-                "priceCurrency": "INR",
-                "unitText": "per trip (260km × ₹9/km)"
-              },
+              "description": "Weekend cab from Hosur to Pondicherry. Distance: 260km, Duration: ~5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Pondicherry Weekend Cab",
@@ -284,13 +248,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Ooty Hill Station Taxi",
-              "description": "Hill station taxi from Hosur to Ooty. Distance: 285km, Duration: ~6.5 hours. Scenic ghat road cab at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "2565",
-                "priceCurrency": "INR",
-                "unitText": "per trip (285km × ₹9/km)"
-              },
+              "description": "Hill station taxi from Hosur to Ooty. Distance: 285km, Duration: ~6.5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Ooty Hill Station Taxi",
@@ -304,13 +262,7 @@ export default function OutstationTaxiSEO() {
             {
               "@type": "Offer",
               "name": "Hosur to Trichy / Madurai Drop Taxi",
-              "description": "One-way drop taxi from Hosur to Trichy or Madurai. Distance: 300–390km, Duration: ~5–6.5 hours. Affordable outstation cab at ₹9/km.",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "2700",
-                "priceCurrency": "INR",
-                "unitText": "per trip (from 300km × ₹9/km)"
-              },
+              "description": "One-way drop taxi from Hosur to Trichy or Madurai. Distance: 300–390km, Duration: ~5–6.5 hours.",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Hosur to Trichy / Madurai Drop Taxi",
@@ -330,10 +282,10 @@ export default function OutstationTaxiSEO() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is the outstation taxi starting rate from Hosur?",
+            "name": "What is the outstation taxi rate from Hosur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yuva Call Taxi offers outstation taxi from Hosur starting at just ₹9 per km for one-way drop trips. Call +91 99442 71322 for transparent outstation rates."
+              "text": "Yuva Call Taxi offers outstation cabs in Hatchback (₹10/km Non-AC, ₹11/km AC) and Sedan (₹11/km Non-AC, ₹12/km AC) with Driver Bata of ₹400 (Hatchback) and ₹500 (Sedan). One-way drops (minimum 300 km) start from ₹15/km for Sedan and ₹21/km for SUV. Call +91 99442 71322 for booking."
             }
           },
           {
@@ -341,87 +293,7 @@ export default function OutstationTaxiSEO() {
             "name": "Is one way drop taxi available from Hosur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! Yuva Call Taxi Hosur specialises in one-way drop taxi service from Hosur to all major cities including Chennai, Bangalore, Salem, Coimbatore, Tirupati, and more. You only pay for the one-way distance — zero return charges. Book at +91 99442 71322."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Hosur to Chennai taxi fare?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Hosur to Chennai taxi fare starts at ₹9 per km. The distance is approximately 310km and the journey takes around 5.5 hours. The estimated one-way fare starts from around ₹2,790. Call +91 99442 71322 to get an exact quote."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does a Hosur to Bangalore taxi cost?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Hosur to Bangalore taxi is available at ₹10 per km. The distance ranges from 35–55km depending on your pick-up and drop location in Bangalore, taking 45–75 minutes. Call Yuva Call Taxi at +91 99442 71322 for booking."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Hosur to Salem drop taxi fare and distance?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Hosur to Salem drop taxi covers approximately 160km and takes about 2.5 hours. The fare starts at ₹9 per km, making the one-way drop estimate around ₹1,440. Book your Salem drop cab at +91 99442 71322."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I book a Hosur to Coimbatore cab?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, Yuva Call Taxi offers reliable Hosur to Coimbatore cabs. The distance is approximately 320km and the journey takes about 5.5 hours. The one-way fare starts at ₹9/km. Call +91 99442 71322 to book your cab."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a Hosur to Tirupati pilgrimage taxi package?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes! Yuva Call Taxi provides Hosur to Tirupati pilgrimage taxis. The distance is approximately 245km (~4.5 hours). Our drivers are experienced on the Tirupati route. Fare starts at ₹9/km. Call +91 99442 71322 for packages."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I book a Hosur to Pondicherry cab?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can book a Hosur to Pondicherry cab by calling Yuva Call Taxi at +91 99442 71322. The distance is approximately 260km (~5 hours). Fare starts at ₹9 per km. Our cabs are available 24/7 for outstation trips."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the Hosur to Ooty hill station taxi safe on ghat roads?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely. Yuva Call Taxi's Hosur to Ooty taxis are driven by experienced chauffeurs well-versed with the Nilgiris ghat roads. The journey covers approximately 285km in about 6.5 hours. Fare starts at ₹9/km. Call +91 99442 71322 to book."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the fare for Hosur to Trichy or Madurai drop taxi?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Hosur to Trichy is approximately 300km (~5 hours) and Hosur to Madurai is around 390km (~6.5 hours). Both routes are available at ₹9/km one-way drop. Contact Yuva Call Taxi at +91 99442 71322 for exact fares and booking."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Innova Crysta outstation rate from Hosur?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Innova Crysta outstation taxi from Hosur is available at competitive per-km rates starting from ₹18 per km. Innova Crysta offers 7-seater luxury comfort for long outstation trips. Call +91 99442 71322 for Innova Crysta booking from Hosur."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Yuva Call Taxi offer Tempo Traveller for group outstation booking from Hosur?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes! Yuva Call Taxi offers Tempo Traveller (12–16 seater) for group outstation bookings from Hosur. Ideal for family trips, corporate outings, and pilgrimages. Call +91 99442 71322 to enquire about availability and rates."
+              "text": "Yes! Yuva Call Taxi Hosur specialises in one-way drop taxi service (minimum 300 km, starting from Sedan ₹15/km and SUV ₹21/km) from Hosur to all major cities including Chennai, Bangalore, Salem, Coimbatore, Tirupati, and more. Book at +91 99442 71322."
             }
           }
         ]
@@ -431,7 +303,7 @@ export default function OutstationTaxiSEO() {
         "@id": "https://www.yuvacalltaxi.com/outstation-taxi#webpage",
         "url": "https://www.yuvacalltaxi.com/outstation-taxi",
         "name": "Outstation Taxi in Hosur | One Way & Round Trip Cabs - Yuva Call Taxi",
-        "description": "Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). Affordable one-way drop taxi starting ₹9/km & round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty & Pondicherry. Zero return fare.",
+        "description": "Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). One-way drop taxi & round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty & Pondicherry. Zero return fare.",
         "inLanguage": "en-IN",
         "isPartOf": {
           "@id": "https://www.yuvacalltaxi.com/#website"
@@ -475,7 +347,7 @@ export default function OutstationTaxiSEO() {
       <title>Outstation Taxi in Hosur | One Way &amp; Round Trip Cabs - Yuva Call Taxi</title>
       <meta
         name="description"
-        content="Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). Affordable one-way drop taxi starting ₹9/km &amp; round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty &amp; Pondicherry. Zero return fare."
+        content="Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). One-way drop taxi & round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty & Pondicherry. Zero return fare."
       />
       <meta name="keywords" content={keywords.join(', ')} />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -504,7 +376,7 @@ export default function OutstationTaxiSEO() {
       />
       <meta
         property="og:description"
-        content="Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). Affordable one-way drop taxi starting ₹9/km &amp; round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty &amp; Pondicherry. Zero return fare."
+        content="Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). One-way drop taxi & round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty & Pondicherry. Zero return fare."
       />
       <meta property="og:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
       <meta property="og:image:alt" content="Yuva Call Taxi Hosur - Outstation Taxi in Hosur" />
@@ -522,7 +394,7 @@ export default function OutstationTaxiSEO() {
       />
       <meta
         name="twitter:description"
-        content="Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). Affordable one-way drop taxi starting ₹9/km &amp; round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty &amp; Pondicherry. Zero return fare."
+        content="Book 24/7 outstation taxi in Hosur with Yuva Call Taxi (+91 99442 71322). One-way drop taxi & round trips to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Ooty & Pondicherry. Zero return fare."
       />
       <meta name="twitter:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
       <meta name="twitter:image:alt" content="Yuva Call Taxi Hosur - Outstation Taxi in Hosur" />

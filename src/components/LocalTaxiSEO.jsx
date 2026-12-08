@@ -114,7 +114,7 @@ const jsonLd = {
       "email": "bookings@yuvacalltaxi.com",
       "logo": "https://www.yuvacalltaxi.com/logo.jpg",
       "image": "https://www.yuvacalltaxi.com/logo.jpg",
-      "priceRange": "₹150 - ₹1,500",
+      "priceRange": "₹150 - ₹2,400",
       "currenciesAccepted": "INR",
       "paymentAccepted": "Cash, UPI, Google Pay, PhonePe, Paytm, Net Banking",
       "hasMap": "https://maps.app.goo.gl/gHwiq68N6k8QekBt8",
@@ -227,54 +227,54 @@ const jsonLd = {
       "name": "Local Taxi Service in Hosur & Surrounding Areas",
       "telephone": "+919944271322",
       "url": "https://www.yuvacalltaxi.com/local-taxi",
-      "description": "24/7 local taxi and cab booking across Hosur, Rayakottai, Denkanikottai, Kelamangalam, Krishnagiri, Bathalapalli, SBM Colony, Anekal & SIPCOT from ₹150. Fast 5-10 minute pickup. Call +91 99442 71322.",
+      "description": "24/7 local taxi and cab booking across Hosur, Rayakottai, Denkanikottai, Kelamangalam, Krishnagiri, Bathalapalli, SBM Colony, Anekal & SIPCOT. Fast 5-10 minute pickup. Call +91 99442 71322.",
       "provider": {
         "@id": "https://www.yuvacalltaxi.com/#localbusiness"
       },
-      "priceRange": "₹150 - ₹1,500",
+      "priceRange": "₹150 - ₹2,400",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Local Taxi Fares Hosur",
+        "name": "Local, Package, Airport & Outstation Tariff Chart Hosur",
         "itemListElement": [
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Hatchback Local Taxi Hosur (Indica / Tiago)"
+              "name": "Local Taxi Hosur (3 km)"
             },
             "price": "150",
             "priceCurrency": "INR",
-            "description": "Starting fare ₹150 for 4 km, then ₹10/km for budget city runs."
+            "description": "Local 3 km ₹150, Extra km ₹20, Night ₹200."
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Sedan Local Taxi Hosur (Dzire / Etios)"
+              "name": "Hourly Packages (1 Hr to 8 Hrs)"
             },
-            "price": "180",
+            "price": "400",
             "priceCurrency": "INR",
-            "description": "Starting fare ₹180 for 4 km, then ₹11/km with full AC comfort."
+            "description": "1 Hr (10 km) to 8 Hrs (100 km) packages for Hatchback and Sedan (Non-AC & AC)."
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "6-Seater SUV Local Taxi Hosur (Ertiga)"
+              "name": "Bangalore Airport Transfer (Including Toll)"
             },
-            "price": "220",
+            "price": "2000",
             "priceCurrency": "INR",
-            "description": "Starting fare ₹220 for 4 km, then ₹15/km for family & group local rides."
+            "description": "Hatchback ₹2,000 (AC ₹2,200) and Sedan ₹2,200 (AC ₹2,400) including toll."
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Innova Crysta Local Taxi Hosur"
+              "name": "Outstation Cab Service"
             },
-            "price": "350",
+            "price": "10",
             "priceCurrency": "INR",
-            "description": "Starting fare ₹350 for 4 km, then ₹18/km for premium executive travel."
+            "description": "Hatchback ₹10/km (AC ₹11/km), Sedan ₹11/km (AC ₹12/km). Bata ₹400 / ₹500. One-way (min 300 km) starts from Sedan ₹15/km and SUV ₹21/km."
           }
         ]
       },
@@ -297,10 +297,10 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          "name": "What is the minimum fare for local taxi service in Hosur?",
+          "name": "How do I check the local, hourly, airport, and outstation taxi tariff?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Local taxi service in Hosur starts at ₹150 for the first 4 kilometers for Non-A/C Hatchback (₹180 for A/C). Sedan cabs (Swift Dzire/Etios) start from ₹180 Non-A/C and ₹220 A/C with transparent per-km billing thereafter and zero surge pricing."
+            "text": "Our official Tariff Chart on the Local Taxi page lists Local (3 km ₹150, Extra km ₹20, Night ₹200), Hourly Packages (1 Hr to 8 Hrs), Bangalore Airport (including toll), Outstation rates, and Driver Bata for Hatchback and Sedan (Non-AC & AC)."
           }
         },
         {
@@ -374,7 +374,7 @@ export default function LocalTaxiSEO() {
       <meta name="title" content="Taxi Near Me, Call Taxi Near Me, Cabs Near Me - Local Taxi Hosur" />
       <meta
         name="description"
-        content="Looking for taxi near me, call taxi near me, or cabs near me in Hosur? Call Yuva Cabs +91 99442 71322 for instant 5-10 min pickup from ₹150. 24/7 cab service & taxi service across Hosur."
+        content="Looking for taxi near me, call taxi near me, or cabs near me in Hosur? Call Yuva Cabs +91 99442 71322 for instant 5-10 min pickup. 24/7 cab service & taxi service across Hosur."
       />
       <meta name="keywords" content={keywords.join(', ')} />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -398,7 +398,7 @@ export default function LocalTaxiSEO() {
       <meta property="og:title" content="Call Taxi Hosur | 24/7 Taxi Service in Hosur - Yuva Cabs" />
       <meta
         property="og:description"
-        content="Need a taxi in Hosur? Call +91 99442 71322 for instant 5-10 min pickup! 24/7 Call Taxi Hosur from ₹150. Cabs at Railway Station, Bus Stand, SIPCOT & Bathalapalli."
+        content="Need a taxi in Hosur? Call +91 99442 71322 for instant 5-10 min pickup! 24/7 Call Taxi Hosur. Cabs at Railway Station, Bus Stand, SIPCOT & Bathalapalli."
       />
       <meta property="og:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
       <meta property="og:locale" content="en_IN" />
@@ -409,7 +409,7 @@ export default function LocalTaxiSEO() {
       <meta property="twitter:title" content="Call Taxi Hosur | 24/7 Taxi Service in Hosur - Yuva Cabs" />
       <meta
         property="twitter:description"
-        content="Need a taxi in Hosur? Call +91 99442 71322 for instant 5-10 min pickup! 24/7 Call Taxi Hosur from ₹150. Cabs at Railway Station, Bus Stand, SIPCOT & Bathalapalli."
+        content="Need a taxi in Hosur? Call +91 99442 71322 for instant 5-10 min pickup! 24/7 Call Taxi Hosur. Cabs at Railway Station, Bus Stand, SIPCOT & Bathalapalli."
       />
       <meta property="twitter:image" content="https://www.yuvacalltaxi.com/logo.jpg" />
 

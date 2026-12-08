@@ -5,6 +5,7 @@ import {
   Navigation, Star, Car, ArrowLeft, Sun, Moon, Zap, Users, Compass, ExternalLink
 } from 'lucide-react';
 import OutstationTaxiSEO from './OutstationTaxiSEO';
+import TariffTable from './TariffTable';
 
 const PHONE = '+919944271322';
 const WHATSAPP = `https://wa.me/919944271322`;
@@ -17,7 +18,6 @@ const routes = [
     distance: '310 km',
     time: '5.5 hrs',
     highway: 'NH48 Expressway',
-    rate: '₹9/km',
     fleet: 'Dzire, Etios, Ertiga, Innova Crysta',
     tag: 'One-Way & Round Trip',
     desc: 'Smooth highway drive via Krishnagiri & Vellore. Affordable one-way drop — pay only for the distance you travel.',
@@ -30,7 +30,6 @@ const routes = [
     distance: '35–55 km',
     time: '45–75 min',
     highway: 'Hosur–Bangalore Highway',
-    rate: '₹10/km',
     fleet: 'Sedan (Dzire) & SUV (Ertiga)',
     tag: 'Daily IT Corridor',
     desc: 'Daily corporate commute for software professionals. Frequent departures, zero waiting time.',
@@ -43,7 +42,6 @@ const routes = [
     distance: '160 km',
     time: '2.5 hrs',
     highway: 'NH44 6-Lane Expressway',
-    rate: '₹9/km',
     fleet: 'Dzire, Etios, Innova Crysta',
     tag: 'Direct NH44 Drop',
     desc: 'Direct 6-lane corridor via Dharmapuri. One-way drop available — zero return charges.',
@@ -56,7 +54,6 @@ const routes = [
     distance: '320 km',
     time: '5.5 hrs',
     highway: 'NH544 via Salem & Erode',
-    rate: '₹9/km',
     fleet: 'Etios, Dzire, Innova Crysta',
     tag: 'Business & Family',
     desc: 'Top-rated outstation cab to the textile capital. Experienced highway chauffeurs, clean AC cars.',
@@ -69,7 +66,6 @@ const routes = [
     distance: '245 km',
     time: '4.5 hrs',
     highway: 'via Chittoor & Palamaner',
-    rate: '₹9/km',
     fleet: 'Innova Crysta, Ertiga, Sedans',
     tag: 'Pilgrimage Darshan',
     desc: 'Complete Tirupati Balaji darshan package with temple wait-time. Safe ghat road navigation.',
@@ -82,7 +78,6 @@ const routes = [
     distance: '260 km',
     time: '5 hrs',
     highway: 'via Tiruvannamalai / Tindivanam',
-    rate: '₹9/km',
     fleet: 'Sedans & Executive SUVs',
     tag: 'Weekend Beach Getaway',
     desc: 'Relaxing beach weekend. Transparent billing, flexible stopovers, zero surge pricing.',
@@ -95,7 +90,6 @@ const routes = [
     distance: '285 km',
     time: '6.5 hrs',
     highway: 'via Mettupalayam / Bandipur',
-    rate: '₹9/km',
     fleet: 'Innova Crysta & Etios',
     tag: 'Hill Station Specialist',
     desc: 'Specialized hill-station drivers skilled in 36 hairpin bends, misty ghat roads, and family holiday comfort.',
@@ -108,7 +102,6 @@ const routes = [
     distance: '300–390 km',
     time: '5–6.5 hrs',
     highway: 'NH44 via Namakkal',
-    rate: '₹9/km',
     fleet: 'Swift Dzire & Innova Crysta',
     tag: 'South TN Express',
     desc: '100% on-time departure guarantee. One-way drop taxi to Trichy, Madurai, Dindigul & Karur.',
@@ -117,25 +110,17 @@ const routes = [
   },
 ];
 
-const fleetTable = [
-  { name: 'Hatchback', type: 'Tiago / Indica', km: '₹9/km', driver: '₹300', tag: 'Economy' },
-  { name: 'Sedan', type: 'Swift Dzire / Etios', km: '₹10/km', driver: '₹350', tag: 'Popular', highlight: true },
-  { name: 'SUV (6-seater)', type: 'Ertiga / XUV', km: '₹15/km', driver: '₹400', tag: 'Group' },
-  { name: 'Innova Crysta', type: '7-Seater Luxury', km: '₹18/km', driver: '₹500', tag: 'Premium' },
-  { name: 'Tempo Traveller', type: '12-16 Seater', km: '₹38/km', driver: '₹600', tag: 'Groups' },
-];
-
 const faqs = [
-  { q: 'What is the outstation taxi rate from Hosur?', a: 'Outstation taxi from Hosur starts at ₹9/km for Hatchback, ₹10/km for Sedan (Swift Dzire/Etios), ₹15/km for SUV (Ertiga), and ₹18/km for Innova Crysta. Driver allowance of ₹300–₹500/day applies for outstation trips.' },
-  { q: 'Do you offer one-way drop taxi from Hosur?', a: 'Yes! We specialize in one-way drop taxis where you pay only for the one-way distance — zero return charges. Available to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Pondicherry, Ooty, Trichy, and Madurai.' },
-  { q: 'What is the taxi fare from Hosur to Chennai?', a: 'Hosur to Chennai taxi fare starts at ₹9/km. For a 310 km one-way drop via NH48, a Swift Dzire costs approximately ₹2,790 + driver allowance. Innova Crysta starts at ₹5,580. Call +91 99442 71322 for exact quotes.' },
-  { q: 'What is the taxi fare from Hosur to Bangalore?', a: 'Hosur to Bangalore taxi starts at ₹10/km. The distance ranges from 35 km (Electronic City) to 55 km (Whitefield/Majestic). Swift Dzire from ₹350 to ₹550. Daily corporate commute packages available.' },
-  { q: 'What is the Hosur to Salem drop taxi rate?', a: 'Hosur to Salem one-way drop taxi starts at ₹9/km for 160 km. Swift Dzire approximately ₹1,440 + driver allowance. Direct route via NH44 6-lane expressway through Dharmapuri.' },
-  { q: 'What is Hosur to Coimbatore cab fare?', a: 'Hosur to Coimbatore cab starts at ₹9/km for 320 km. Swift Dzire approximately ₹2,880 + allowance. Innova Crysta for families from ₹5,760. Experienced highway drivers via NH544.' },
-  { q: 'Do you have Tirupati darshan package taxi from Hosur?', a: 'Yes! Complete Tirupati Balaji pilgrimage cab with temple darshan wait-time included. 245 km via Chittoor. Rates from ₹9/km with Innova Crysta and Ertiga available for groups.' },
-  { q: 'What is Hosur to Pondicherry cab rate?', a: 'Hosur to Pondicherry cab starts at ₹9/km for 260 km. Sedan approximately ₹2,340 + allowance. Round trip and weekend packages available. Multiple scenic stopovers on request.' },
-  { q: 'Do you drive on Ooty ghat roads?', a: 'Yes — we have specialized hill station chauffeurs trained for 36-hairpin-bend Ooty ghat roads. Innova Crysta and Toyota Etios recommended for safety and comfort. 285 km from Hosur.' },
-  { q: 'What is the Innova Crysta rate per km from Hosur?', a: 'Toyota Innova Crysta outstation rate from Hosur is ₹18/km + ₹500 driver allowance. For airport fixed packages ₹2,800 (BLR). Half-day and full-day local packages also available. Call +91 99442 71322.' },
+  { q: 'How can I check the outstation taxi tariff from Hosur?', a: 'You can view our complete official rate card in the Tariff Chart section on this page for Hatchback and Sedan (Non-AC and AC), Driver Bata, and One-Way Drop (minimum 300 km, starting from Sedan ₹15/km and SUV ₹21/km).' },
+  { q: 'Do you offer one-way drop taxi from Hosur?', a: 'Yes! We specialize in one-way drop taxis (minimum 300 km) starting from ₹15/km for Sedan and ₹21/km for SUV — zero return charges. Available to Chennai, Bangalore, Salem, Coimbatore, Tirupati, Pondicherry, Ooty, Trichy, and Madurai.' },
+  { q: 'What is the distance and travel time from Hosur to Chennai?', a: 'Hosur to Chennai is approximately 310 km via the NH48 Expressway and takes around 5.5 hours. Call +91 99442 71322 for instant booking.' },
+  { q: 'Do you provide daily cabs from Hosur to Bangalore?', a: 'Yes! We operate daily cabs between Hosur and Electronic City, Silk Board, Whitefield, and Majestic (35–55 km, ~45–75 min).' },
+  { q: 'Can I book a Hosur to Salem drop taxi?', a: 'Yes! Hosur to Salem covers 160 km (~2.5 hours) via the NH44 6-lane expressway through Dharmapuri.' },
+  { q: 'Do you offer Hosur to Coimbatore cabs?', a: 'Yes! We provide 24/7 outstation cabs from Hosur to Coimbatore (320 km, ~5.5 hours) via NH544 with experienced highway drivers.' },
+  { q: 'Do you have Tirupati darshan package taxi from Hosur?', a: 'Yes! Complete Tirupati Balaji pilgrimage cab with temple darshan wait-time included (245 km via Chittoor, ~4.5 hours).' },
+  { q: 'Can I book a Hosur to Pondicherry weekend cab?', a: 'Yes! We offer Hosur to Pondicherry outstation cabs (260 km, ~5 hours) for one-way drops and weekend round trips.' },
+  { q: 'Do you drive on Ooty ghat roads?', a: 'Yes — we have specialized hill station chauffeurs trained for 36-hairpin-bend Ooty ghat roads (285 km from Hosur, ~6.5 hours).' },
+  { q: 'Are AC and Non-AC cabs available for outstation trips?', a: 'Yes! Both Non-AC and AC Hatchbacks and Sedans are available 24/7 for outstation travel. Refer to the Tariff Chart above or call +91 99442 71322.' },
 ];
 
 export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) {
@@ -211,7 +196,7 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
               <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/20 text-brand-yellow text-xs font-black uppercase tracking-widest mb-6">
                 <Navigation className="w-3.5 h-3.5" />
-                <span>Outstation Taxi in Hosur · One-Way Drop @ ₹9/km · Zero Return Fare</span>
+                <span>Outstation Taxi in Hosur · One-Way &amp; Round Trip · Zero Return Fare</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight mb-4">
@@ -227,7 +212,7 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
               {/* Stats */}
               <div className="flex flex-wrap justify-center gap-4 mb-10">
                 {[
-                  { val: '₹9/km', lbl: 'Starting Rate' },
+                  { val: 'AC & Non-AC', lbl: 'Hatchback & Sedan' },
                   { val: 'One-Way', lbl: 'Pay Only One Direction' },
                   { val: '8+', lbl: 'Major Destinations' },
                   { val: '24/7', lbl: 'Round-the-Clock Service' },
@@ -278,7 +263,7 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
           <div className="max-w-5xl mx-auto px-4">
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
               {[
-                { val: '₹9/km', lbl: 'Starting Outstation Rate' },
+                { val: 'Zero Hidden Fees', lbl: 'Transparent Rate Card' },
                 { val: 'One-Way Drop', lbl: 'Pay Only One Direction' },
                 { val: 'Zero Surge', lbl: 'Flat Rate Any Time' },
                 { val: '24/7', lbl: 'Instant Cab Dispatch' },
@@ -318,7 +303,6 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
                       <span className="text-[10px] font-black uppercase tracking-wider text-brand-yellow px-2 py-0.5 rounded bg-brand-yellow/10 border border-brand-yellow/20">
                         {r.tag}
                       </span>
-                      <span className="text-xs font-black text-brand-yellow">{r.rate}</span>
                     </div>
 
                     <h3 className="text-sm font-black text-white mb-1 group-hover:text-brand-yellow transition-colors">
@@ -362,62 +346,8 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
           </div>
         </section>
 
-        {/* ── FLEET RATE TABLE ── */}
-        <section className="py-16 md:py-20 bg-[#070a11] border-b border-white/5">
-          <div className="max-w-4xl mx-auto px-4">
-            <div className="text-center mb-10">
-              <span className="text-xs font-black uppercase tracking-widest text-brand-yellow">Rate Card</span>
-              <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">
-                Outstation Taxi Rates from <span className="text-brand-yellow">Hosur</span>
-              </h2>
-              <p className="text-sm text-brand-silver mt-2">Transparent per-km rates · Driver allowance included</p>
-            </div>
-
-            <div className="overflow-x-auto rounded-2xl border border-white/10">
-              <table className="w-full text-xs text-left">
-                <thead>
-                  <tr className="bg-brand-charcoal/60 border-b border-white/10">
-                    <th className="px-4 py-3 font-black text-brand-yellow uppercase tracking-wider">Vehicle</th>
-                    <th className="px-4 py-3 font-black text-brand-yellow uppercase tracking-wider">Type</th>
-                    <th className="px-4 py-3 font-black text-brand-yellow uppercase tracking-wider">Rate/km</th>
-                    <th className="px-4 py-3 font-black text-brand-yellow uppercase tracking-wider">Driver Allowance</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {fleetTable.map((f, i) => (
-                    <tr
-                      key={f.name}
-                      className={`border-b border-white/5 ${f.highlight ? 'bg-brand-yellow/5' : i % 2 === 0 ? 'bg-transparent' : 'bg-white/2'}`}
-                    >
-                      <td className="px-4 py-3">
-                        <div className="font-black text-white">{f.name}</div>
-                        <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${f.highlight ? 'bg-brand-yellow/20 text-brand-yellow' : 'bg-white/5 text-brand-silver'}`}>
-                          {f.tag}
-                        </span>
-                      </td>
-                      <td className="px-4 py-3 text-brand-silver">{f.type}</td>
-                      <td className="px-4 py-3 font-black text-brand-yellow">{f.km}</td>
-                      <td className="px-4 py-3 text-brand-silver">{f.driver}/day</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-
-            <p className="text-[11px] text-brand-silver mt-3 text-center">
-              * Toll charges extra · A/C / Non-A/C same outstation rate · GST bills available for corporate trips
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-3 justify-center mt-8">
-              <a href={`tel:${PHONE}`}
-                className="flex items-center justify-center space-x-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brand-yellow to-brand-gold text-brand-black font-black text-sm hover:brightness-105 active:scale-95 transition-all"
-              >
-                <Phone className="w-4 h-4 fill-brand-black" />
-                <span>Get Exact Quote — 99442 71322</span>
-              </a>
-            </div>
-          </div>
-        </section>
+        {/* ── OFFICIAL TARIFF CHART ── */}
+        <TariffTable />
 
         {/* ── FAQ ── */}
         <section className="py-16 border-b border-white/5">
@@ -457,7 +387,7 @@ export default function OutstationTaxiPage({ theme, setTheme, onNavigateHome }) 
               Ready to Book Your <span className="text-brand-yellow">Outstation Cab?</span>
             </h2>
             <p className="text-sm text-brand-silver mb-8">
-              One-way drop taxi from Hosur · ₹9/km · 24/7 booking · Zero cancellation · Clean AC cabs.
+              One-way drop &amp; round trip taxi from Hosur · 24/7 booking · Zero cancellation · Clean AC &amp; Non-AC cabs.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a

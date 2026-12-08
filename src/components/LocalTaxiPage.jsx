@@ -6,49 +6,12 @@ import {
   Building2, Users, Zap, Search, ChevronRight, Check
 } from 'lucide-react';
 import LocalTaxiSEO from './LocalTaxiSEO';
+import TariffTable from './TariffTable';
 
 const PHONE = '+919944271322';
 const DISPLAY_PHONE = '+91 99442 71322';
 const WHATSAPP = `https://wa.me/919944271322`;
 const GOOGLE_MAP = 'https://maps.app.goo.gl/gHwiq68N6k8QekBt8';
-
-const fleets = [
-  {
-    name: 'Hatchback', sub: 'Tiago / Indica / Figo', seats: '4+1',
-    minFare: '₹150', perKm: '₹10/km', ac: '₹180 min | ₹11/km',
-    best: 'Budget local runs & quick city hops across Hosur',
-    tag: 'Economy', color: 'from-slate-500 to-slate-700'
-  },
-  {
-    name: 'Premium Sedan', sub: 'Swift Dzire / Toyota Etios', seats: '4+1',
-    minFare: '₹180', perKm: '₹11/km', ac: '₹220 min | ₹12/km',
-    best: 'Railway station, corporate & family city rides',
-    tag: 'Most Popular', color: 'from-brand-yellow to-brand-gold', highlight: true
-  },
-  {
-    name: 'Executive SUV', sub: 'Ertiga / XUV / Triber', seats: '6+1',
-    minFare: '₹220', perKm: '₹15/km', ac: '₹280 min | ₹16/km',
-    best: 'Family outings & medium-group local rides in Hosur',
-    tag: 'Spacious', color: 'from-blue-500 to-blue-700'
-  },
-  {
-    name: 'Innova Crysta', sub: 'Luxury 7-Seater MPV', seats: '7+1',
-    minFare: '₹350', perKm: '₹18/km', ac: '₹400 min | ₹20/km',
-    best: 'VIP city commute, weddings & corporate visits',
-    tag: 'Premium', color: 'from-purple-600 to-purple-800'
-  },
-];
-
-const popularLocalRoutes = [
-  { from: 'Hosur Bus Stand', to: 'Hosur Railway Station', distance: '3 km', time: '8 min', fare: '₹150 (Hatchback) / ₹180 (Sedan)' },
-  { from: 'Railway Station / Bus Stand', to: 'SIPCOT Phase 1 & 2', distance: '6-9 km', time: '12 min', fare: '₹180 - ₹240' },
-  { from: 'Hosur City Center', to: 'Bathalapalli Market', distance: '5 km', time: '10 min', fare: '₹160 - ₹200' },
-  { from: 'Hosur Town', to: 'Rayakottai / Housing Board', distance: '28 km', time: '35 min', fare: '₹450 - ₹550' },
-  { from: 'Hosur Town', to: 'Denkanikottai Taluk', distance: '26 km', time: '35 min', fare: '₹550 - ₹650' },
-  { from: 'Hosur City', to: 'Kelamangalam Town', distance: '20 km', time: '25 min', fare: '₹400 - ₹500' },
-  { from: 'Hosur Central', to: 'Anekal / Attibele Border', distance: '12 km', time: '18 min', fare: '₹280 - ₹350' },
-  { from: 'Hosur City', to: 'Kempegowda Airport (BLR)', distance: '78 km', time: '75 min', fare: 'Fixed ₹2,200 (Sedan)' },
-];
 
 const quickHotspots = [
   { name: 'Hosur Railway Station', wait: '3 min pickup', desc: 'Stationed at Platform 1 & 2 exit gates' },
@@ -70,9 +33,9 @@ const localZones = [
 
 const faqs = [
   { q: 'What is the phone number for Call Taxi in Hosur?', a: 'The direct 24/7 hotline for Yuva Call Taxi Hosur is +91 99442 71322. Call anytime for instant cab dispatch within 5 to 10 minutes.' },
-  { q: 'What is the minimum fare for local taxi service in Hosur?', a: 'Local taxi service in Hosur starts at ₹150 for the first 4 kilometers for Non-A/C Hatchback (₹180 for A/C). Sedan cabs (Swift Dzire/Etios) start from ₹180 Non-A/C and ₹220 A/C with transparent per-km billing thereafter and zero surge pricing.' },
+  { q: 'How do I check the local, hourly, airport, and outstation taxi tariff?', a: 'You can view our complete official rate card in the Tariff Chart section on this page covering Local (3 km), Hourly Packages (1 to 8 hours), Bangalore Airport, Outstation, and Bata rates.' },
   { q: 'How fast is your local cab pickup in Hosur?', a: 'Our nearest GPS-tracked driver arrives in 3 to 10 minutes across all Hosur areas. Railway Station and Bus Stand pickups average 3 to 5 minutes, while SIPCOT, Bathalapalli, and residential colonies average 5 to 8 minutes.' },
-  { q: 'Do you provide taxi service in Rayakottai and Rayakottai Housing Board?', a: 'Yes! Yuva Call Taxi provides 24/7 call taxi service in Rayakottai and Rayakottai Housing Board. We offer swift local pickups, direct trips to Hosur city, Krishnagiri, and Kempegowda International Airport drops starting at ₹9/km.' },
+  { q: 'Do you provide taxi service in Rayakottai and Rayakottai Housing Board?', a: 'Yes! Yuva Call Taxi provides 24/7 call taxi service in Rayakottai and Rayakottai Housing Board. We offer swift local pickups, direct trips to Hosur city, Krishnagiri, and Kempegowda International Airport drops.' },
   { q: 'Is cab service available in Denkanikottai, Kelamangalam, and Thally?', a: 'Yes! We cover Denkanikottai, Kelamangalam, and Thally with dedicated 24-hour cabs. Whether you need a local trip, hospital visit, or outstation journey, call +91 99442 71322 for instant dispatch.' },
   { q: 'How fast can I get a taxi in Bathalapalli, Alasanatham, Anthivadi, and SBM Colony?', a: 'Our drivers are stationed across all Hosur residential and commercial hubs. Average arrival time in Bathalapalli, Alasanatham, Anthivadi, SBM Colony, Navadhi, and Muneeswar Nagar is just 5 to 8 minutes.' },
   { q: 'Do you offer cabs to Anekal, Krishnagiri, Belagondapalli, and Berigai?', a: 'Yes! We operate frequent cabs connecting Hosur to Anekal, Krishnagiri (NH44), Belagondapalli, Mathakondapalli, Perandapalli, Poonapalli, and Berigai with transparent rates and zero hidden charges.' },
@@ -155,7 +118,7 @@ export default function LocalTaxiPage({ theme, setTheme, onNavigateHome }) {
               {/* PRIMARY H1 FOR SEO RANKING */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight mb-4">
                 Call Taxi Hosur<br />
-                <span className="text-brand-yellow text-glow-yellow">24/7 Taxi Service in Hosur from ₹150</span>
+                <span className="text-brand-yellow text-glow-yellow">24/7 Local Taxi Service in Hosur</span>
               </h1>
 
               <p className="text-sm sm:text-base text-brand-silver font-medium leading-relaxed max-w-3xl mx-auto mb-6">
@@ -183,7 +146,7 @@ export default function LocalTaxiPage({ theme, setTheme, onNavigateHome }) {
               <div className="flex flex-wrap justify-center gap-3 sm:gap-4 mb-8">
                 {[
                   { val: '5-10 min', lbl: 'Avg Pickup Time' },
-                  { val: '₹150', lbl: 'Starting Fare (4 km)' },
+                  { val: '0%', lbl: 'Driver Cancellation' },
                   { val: '4.9 ★', lbl: '103 Google Reviews' },
                   { val: '24/7', lbl: 'Round-the-Clock' },
                 ].map((s) => (
@@ -271,119 +234,8 @@ export default function LocalTaxiPage({ theme, setTheme, onNavigateHome }) {
           </div>
         </section>
 
-        {/* TRANSPARENT FLEET PRICING */}
-        <section className="py-14 md:py-20 border-b border-white/5">
-          <div className="max-w-6xl mx-auto px-4">
-            <div className="text-center mb-10">
-              <span className="text-xs font-black uppercase tracking-widest text-brand-yellow">Transparent Fares</span>
-              <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">
-                Transparent Local Taxi Fares in <span className="text-brand-yellow">Hosur</span>
-              </h2>
-              <p className="text-sm text-brand-silver mt-2">4 km minimum fare • Transparent meter billing • No hidden charges • Zero surge pricing</p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-              {fleets.map((f) => (
-                <div
-                  key={f.name}
-                  className={`relative p-5 rounded-3xl border flex flex-col justify-between transition-all ${
-                    f.highlight
-                      ? 'border-brand-yellow/50 bg-brand-yellow/5 shadow-[0_0_30px_rgba(255,212,59,0.1)]'
-                      : 'border-white/10 bg-brand-charcoal/40 hover:border-white/20'
-                  }`}
-                >
-                  {f.highlight && (
-                    <div className="absolute -top-3 left-1/2 -translate-x-1/2">
-                      <span className="px-3 py-0.5 rounded-full bg-brand-yellow text-brand-black text-[10px] font-black uppercase tracking-widest whitespace-nowrap">
-                        ★ Most Popular
-                      </span>
-                    </div>
-                  )}
-
-                  <div>
-                    <div className="mb-3">
-                      <span className={`text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-gradient-to-r ${f.color} text-white`}>
-                        {f.tag}
-                      </span>
-                    </div>
-
-                    <h3 className="text-base font-black text-white">{f.name}</h3>
-                    <p className="text-[11px] text-brand-silver mb-4">{f.sub} • {f.seats}</p>
-
-                    <div className="space-y-2 text-xs mb-4">
-                      <div className="flex justify-between">
-                        <span className="text-brand-gray">Non-A/C:</span>
-                        <span className="font-black text-white">{f.minFare} min • {f.perKm}</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span className="text-brand-gray">A/C:</span>
-                        <span className="font-black text-brand-yellow">{f.ac}</span>
-                      </div>
-                    </div>
-
-                    <p className="text-[11px] text-brand-silver leading-relaxed">{f.best}</p>
-                  </div>
-
-                  <button
-                    onClick={bookCall}
-                    className="mt-4 w-full py-2.5 rounded-xl bg-brand-yellow text-brand-black font-black text-xs hover:brightness-105 active:scale-95 transition-all flex items-center justify-center space-x-1.5"
-                  >
-                    <Phone className="w-3.5 h-3.5 fill-brand-black" />
-                    <span>Call To Book</span>
-                  </button>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* POPULAR LOCAL ROUTES TABLE */}
-        <section className="py-14 bg-[#070a11] border-b border-white/5">
-          <div className="max-w-5xl mx-auto px-4">
-            <div className="text-center mb-8">
-              <span className="text-xs font-black uppercase tracking-widest text-brand-yellow">Hosur Route Estimates</span>
-              <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">
-                Popular Local Routes &amp; Approximate Fares
-              </h2>
-              <p className="text-xs sm:text-sm text-brand-silver mt-1">Approximate travel times and transparent taxi rates across Hosur.</p>
-            </div>
-
-            <div className="overflow-x-auto rounded-2xl border border-white/10 bg-brand-charcoal/30">
-              <table className="w-full text-left text-xs sm:text-sm text-brand-silver">
-                <thead className="bg-white/5 text-white font-black uppercase tracking-wider text-[11px] border-b border-white/10">
-                  <tr>
-                    <th className="py-3 px-4">Pickup → Drop Location</th>
-                    <th className="py-3 px-3">Distance</th>
-                    <th className="py-3 px-3">Time</th>
-                    <th className="py-3 px-4 text-brand-yellow">Estimated Fare</th>
-                    <th className="py-3 px-3 text-right">Action</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-white/5">
-                  {popularLocalRoutes.map((r, idx) => (
-                    <tr key={idx} className="hover:bg-white/5 transition-colors">
-                      <td className="py-3 px-4 font-bold text-white">
-                        {r.from} <span className="text-brand-yellow font-black">↔</span> {r.to}
-                      </td>
-                      <td className="py-3 px-3">{r.distance}</td>
-                      <td className="py-3 px-3">{r.time}</td>
-                      <td className="py-3 px-4 font-black text-white">{r.fare}</td>
-                      <td className="py-3 px-3 text-right">
-                        <a
-                          href={`tel:${PHONE}`}
-                          className="inline-flex items-center space-x-1 px-3 py-1.5 rounded-lg bg-brand-yellow text-brand-black font-black text-xs hover:brightness-105"
-                        >
-                          <Phone className="w-3 h-3 fill-brand-black" />
-                          <span>Call</span>
-                        </a>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
+        {/* OFFICIAL TARIFF CHART */}
+        <TariffTable />
 
         {/* 36+ HOSUR LOCALITIES COVERAGE */}
         <section className="py-14 md:py-20 border-b border-white/5">
@@ -464,7 +316,7 @@ export default function LocalTaxiPage({ theme, setTheme, onNavigateHome }) {
                 { icon: Star, title: 'Top Rated in Hosur (4.9 ★)', desc: '1,420+ verified 5-star customer reviews across Hosur and Krishnagiri district.' },
                 { icon: Clock, title: 'True 24/7 Availability', desc: 'Midnight hospital trips, early morning train/bus connections — we never sleep.' },
                 { icon: Car, title: 'Clean AC & Non-AC Fleet', desc: 'Daily sanitized Hatchbacks, Sedans, SUVs & Innova Crysta ready to go.' },
-                { icon: Search, title: 'Transparent Fares from ₹150', desc: 'Zero hidden fees. Clear meter per-km billing with no midnight surge charges.' },
+                { icon: Search, title: 'Transparent Rate Card', desc: 'Zero hidden fees. Clear local, hourly, airport, and outstation tariff chart.' },
               ].map(({ icon: Icon, title, desc }) => (
                 <div key={title} className="p-5 rounded-2xl bg-brand-charcoal/30 border border-white/10 hover:border-brand-yellow/30 transition-all">
                   <Icon className="w-6 h-6 text-brand-yellow mb-3" />
@@ -538,11 +390,11 @@ export default function LocalTaxiPage({ theme, setTheme, onNavigateHome }) {
             {/* Internal links to other high-converting services */}
             <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-brand-silver">
               <a href="/airport-taxi" className="text-brand-yellow hover:underline">
-                ✈️ Bangalore Airport Taxi from Hosur (Fixed ₹2,200) →
+                ✈️ Bangalore Airport Taxi from Hosur →
               </a>
               <span>•</span>
               <a href="/outstation-taxi" className="text-brand-yellow hover:underline">
-                🛣️ Outstation Drop Taxi in Hosur (₹9/km) →
+                🛣️ Outstation Drop Taxi in Hosur →
               </a>
             </div>
 
